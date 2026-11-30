@@ -1,8 +1,8 @@
 {
-  "editionDate": "2026-11-29",
-  "generatedAt": "2026-11-29T03:59:42.272Z",
-  "windowStart": "2026-11-28T03:59:42.272Z",
-  "windowEnd": "2026-11-29T03:59:42.272Z",
+  "editionDate": "2026-11-30",
+  "generatedAt": "2026-11-30T04:33:15.479Z",
+  "windowStart": "2026-11-29T04:33:15.479Z",
+  "windowEnd": "2026-11-30T04:33:15.479Z",
   "summary": "过去 24 小时 AI 新闻按技术、模型、商业、投资、安全与监管聚合。页面优先展示影响力高、来源清晰、并且能解释后续产业意义的信号。",
   "metrics": {
     "stories": 14,
@@ -12,8 +12,8 @@
   },
   "keylines": [
     {
-      "title": "芯片是今日主轴",
-      "text": "过去 24 小时里，芯片相关内容占比最高，说明媒体报道和社交讨论正在向这一方向集中。"
+      "title": "商业是今日主轴",
+      "text": "过去 24 小时里，商业相关内容占比最高，说明媒体报道和社交讨论正在向这一方向集中。"
     },
     {
       "title": "Grok / xAI带动 X 讨论",
@@ -25,6 +25,45 @@
     }
   ],
   "stories": [
+    {
+      "id": "techcrunch-ai-whatever-you-do-with-ai-don-t-use-it-to-secretly-record-your-dates",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "analysis": "这条新闻属于商业化信号，后续重点是它是否进入高频工作流，并形成稳定付费或留存。",
+      "category": "business",
+      "categoryLabel": "商业",
+      "impact": "medium",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-11-29T21:29:31.000Z",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "tags": [
+        "商业"
+      ]
+    },
+    {
+      "id": "the-verge-ai-jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on...",
+      "analysis": "芯片、模型套件和 Agent 编排框架一起出现时，重点不是单点性能，而是端到端推理成本、部署效率和生态绑定。",
+      "category": "chips",
+      "categoryLabel": "芯片",
+      "impact": "medium",
+      "source": {
+        "name": "The Verge AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-11-29T21:43:48.000Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "tags": [
+        "芯片",
+        "NVIDIA"
+      ]
+    },
     {
       "id": "techcrunch-ai-anthropic-denies-that-claude-is-trained-to-sabotage-work",
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -38,7 +77,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-11-28T20:45:00.000Z",
+      "publishedAt": "2026-11-30T03:18:15.479Z",
       "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
       "tags": [
         "大模型",
@@ -58,7 +97,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-11-28T17:46:47.000Z",
+      "publishedAt": "2026-11-30T02:03:15.479Z",
       "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
       "tags": [
         "监管",
@@ -78,7 +117,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-11-28T14:00:00.000Z",
+      "publishedAt": "2026-11-30T00:48:15.479Z",
       "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
       "tags": [
         "安全"
@@ -97,7 +136,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-11-29T02:44:42.272Z",
+      "publishedAt": "2026-11-29T23:33:15.479Z",
       "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
       "tags": [
         "芯片",
@@ -117,7 +156,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-11-29T01:29:42.272Z",
+      "publishedAt": "2026-11-29T22:18:15.479Z",
       "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
       "tags": [
         "商业",
@@ -138,7 +177,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-11-29T00:14:42.272Z",
+      "publishedAt": "2026-11-29T21:03:15.479Z",
       "url": "https://www.theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes",
       "tags": [
         "芯片",
@@ -159,7 +198,7 @@
         "type": "Research media"
       },
       "region": "US",
-      "publishedAt": "2026-11-28T22:59:42.272Z",
+      "publishedAt": "2026-11-29T19:48:15.479Z",
       "url": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
       "tags": [
         "商业"
@@ -178,7 +217,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-11-28T21:44:42.272Z",
+      "publishedAt": "2026-11-29T18:33:15.479Z",
       "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
       "tags": [
         "商业"
@@ -197,7 +236,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-11-28T20:29:42.272Z",
+      "publishedAt": "2026-11-29T17:18:15.479Z",
       "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
       "tags": [
         "芯片",
@@ -217,7 +256,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-11-28T19:14:42.272Z",
+      "publishedAt": "2026-11-29T16:03:15.479Z",
       "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
       "tags": [
         "大模型",
@@ -237,7 +276,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-11-28T17:59:42.272Z",
+      "publishedAt": "2026-11-29T14:48:15.479Z",
       "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
       "tags": [
         "大模型",
@@ -257,53 +296,12 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-11-28T16:44:42.272Z",
+      "publishedAt": "2026-11-29T13:33:15.479Z",
       "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
       "tags": [
         "商业",
         "Google",
         "多模态"
-      ]
-    },
-    {
-      "id": "the-verge-ai-fcc-signs-off-on-spacex-s-plan-to-put-up-to-1-million-data-center-s",
-      "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-      "summary": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative.",
-      "analysis": "模型托管关系会牵动算力、商业竞争和数据控制权，供应方承诺之外还要看合同约束与平台中立性。",
-      "category": "chips",
-      "categoryLabel": "芯片",
-      "impact": "medium",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-11-28T15:29:42.272Z",
-      "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-      "tags": [
-        "芯片",
-        "Google",
-        "数据中心"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-jensen-huang-broke-nvidia-s-code-of-conduct-and-his-employees-may-",
-      "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-      "summary": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
-      "analysis": "AI 编程工具竞争正在进入大型迁移和多步骤修复场景，差异会体现在代码库理解、权限控制和可审计输出。",
-      "category": "chips",
-      "categoryLabel": "芯片",
-      "impact": "medium",
-      "source": {
-        "name": "TechCrunch AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-11-28T14:14:42.272Z",
-      "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-      "tags": [
-        "芯片",
-        "NVIDIA"
       ]
     }
   ],
