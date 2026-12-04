@@ -1,14 +1,14 @@
 {
   "editionDate": "2026-12-04",
-  "generatedAt": "2026-12-03T22:20:43.366Z",
-  "windowStart": "2026-12-02T22:20:43.366Z",
-  "windowEnd": "2026-12-03T22:20:43.366Z",
+  "generatedAt": "2026-12-04T11:41:47.950Z",
+  "windowStart": "2026-12-03T11:41:47.950Z",
+  "windowEnd": "2026-12-04T11:41:47.950Z",
   "summary": "过去 24 小时 AI 新闻按技术、模型、商业、投资、安全与监管聚合。页面优先展示影响力高、来源清晰、并且能解释后续产业意义的信号。",
   "metrics": {
     "stories": 14,
     "sources": 8,
     "xSignals": 6,
-    "investmentMentions": 7
+    "investmentMentions": 10
   },
   "keylines": [
     {
@@ -25,6 +25,107 @@
     }
   ],
   "stories": [
+    {
+      "id": "mit-tr-ai-here-s-how-ai-is-hijacking-the-drug-industry-from-the-inside",
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.",
+      "analysis": "这条新闻属于资本与基础设施信号，后续重点是投入规模、成本压力和真实需求是否匹配。",
+      "category": "investment",
+      "categoryLabel": "投资",
+      "impact": "high",
+      "source": {
+        "name": "MIT Technology Review",
+        "type": "Research media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-04T10:00:00.000Z",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "tags": [
+        "投资",
+        "Anthropic"
+      ]
+    },
+    {
+      "id": "nvidia-blog-nvidia-s-gilad-shainer-the-network-connects-racks-of-servers-into-on",
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing.",
+      "analysis": "芯片、模型套件和 Agent 编排框架一起出现时，重点不是单点性能，而是端到端推理成本、部署效率和生态绑定。",
+      "category": "chips",
+      "categoryLabel": "芯片",
+      "impact": "medium",
+      "source": {
+        "name": "NVIDIA Blog",
+        "type": "Official"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-03T23:53:06.000Z",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "tags": [
+        "芯片",
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "nvidia-blog-light-switch-to-dimmer-nvidia-s-vladimir-troy-and-warren-barkley-on-",
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off.",
+      "analysis": "芯片、模型套件和 Agent 编排框架一起出现时，重点不是单点性能，而是端到端推理成本、部署效率和生态绑定。",
+      "category": "chips",
+      "categoryLabel": "芯片",
+      "impact": "medium",
+      "source": {
+        "name": "NVIDIA Blog",
+        "type": "Official"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-03T23:41:53.000Z",
+      "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+      "tags": [
+        "芯片",
+        "NVIDIA",
+        "数据中心"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-nvidia-ceo-jensen-huang-s-credibility-takes-a-beating-in-the-senat",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "analysis": "芯片、模型套件和 Agent 编排框架一起出现时，重点不是单点性能，而是端到端推理成本、部署效率和生态绑定。",
+      "category": "chips",
+      "categoryLabel": "芯片",
+      "impact": "medium",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-04T00:35:52.000Z",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "tags": [
+        "芯片",
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "the-verge-ai-silicon-valley-is-this-your-king",
+      "title": "Silicon Valley, is this your king?",
+      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated suppl...",
+      "analysis": "芯片、模型套件和 Agent 编排框架一起出现时，重点不是单点性能，而是端到端推理成本、部署效率和生态绑定。",
+      "category": "chips",
+      "categoryLabel": "芯片",
+      "impact": "medium",
+      "source": {
+        "name": "The Verge AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-03T23:34:16.000Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "tags": [
+        "芯片",
+        "NVIDIA"
+      ]
+    },
     {
       "id": "the-verge-ai-anthropic-openai-and-others-push-for-urgent-upgrade-to-advanced-enc",
       "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
@@ -89,6 +190,25 @@
       ]
     },
     {
+      "id": "the-verge-ai-rumors-of-the-encryption-ai-apocalypse-keep-coming",
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post.",
+      "analysis": "这条新闻属于商业化信号，后续重点是它是否进入高频工作流，并形成稳定付费或留存。",
+      "category": "business",
+      "categoryLabel": "商业",
+      "impact": "low",
+      "source": {
+        "name": "The Verge AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-03T23:24:01.000Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "tags": [
+        "商业"
+      ]
+    },
+    {
       "id": "the-verge-ai-google-has-a-new-game-making-tool-for-co-creation-with-ai",
       "title": "Google has a new game-making tool for ‘co-creation’ with AI",
       "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post.",
@@ -131,6 +251,27 @@
       ]
     },
     {
+      "id": "techcrunch-ai-vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "analysis": "用自家 Agent 完成融资是强营销信号，但真正的验证在于企业客户是否愿意把高价值流程交给同类自动化系统。",
+      "category": "safety",
+      "categoryLabel": "安全",
+      "impact": "high",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-03T22:22:38.000Z",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "tags": [
+        "安全",
+        "Google",
+        "企业 AI"
+      ]
+    },
+    {
       "id": "google-ai-introducing-mid-conversation-instructions-in-the-gemini-api",
       "title": "Introducing mid-conversation instructions in the Gemini API",
       "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
@@ -170,152 +311,6 @@
         "芯片",
         "NVIDIA",
         "企业 AI"
-      ]
-    },
-    {
-      "id": "google-ai-the-latest-ai-news-we-announced-in-november-2026",
-      "title": "The latest AI news we announced in November 2026",
-      "summary": "Here are Google’s latest AI updates from November 2026",
-      "analysis": "这条新闻属于技术路线信号，后续重点是可复现性、工程成本和是否能被开源或商业系统快速吸收。",
-      "category": "research",
-      "categoryLabel": "技术",
-      "impact": "medium",
-      "source": {
-        "name": "Google AI Blog",
-        "type": "Official"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-03T17:00:00.000Z",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "tags": [
-        "技术",
-        "Google",
-        "多模态"
-      ]
-    },
-    {
-      "id": "nvidia-blog-nvidia-s-rory-kelleher-in-healthcare-ai-agents-head-to-the-bedside-a",
-      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthca...",
-      "analysis": "芯片、模型套件和 Agent 编排框架一起出现时，重点不是单点性能，而是端到端推理成本、部署效率和生态绑定。",
-      "category": "chips",
-      "categoryLabel": "芯片",
-      "impact": "medium",
-      "source": {
-        "name": "NVIDIA Blog",
-        "type": "Official"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-03T16:00:33.000Z",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-      "tags": [
-        "芯片",
-        "NVIDIA",
-        "Agent",
-        "企业 AI"
-      ]
-    },
-    {
-      "id": "the-verge-ai-my-ai-shopping-agent-failed-me-on-black-friday",
-      "title": "My AI shopping agent failed me on Black Friday",
-      "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf.",
-      "analysis": "这条新闻属于商业化信号，后续重点是它是否进入高频工作流，并形成稳定付费或留存。",
-      "category": "business",
-      "categoryLabel": "商业",
-      "impact": "medium",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-03T17:50:09.000Z",
-      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-      "tags": [
-        "商业",
-        "Agent"
-      ]
-    },
-    {
-      "id": "the-verge-ai-linkedin-still-has-a-ton-of-ai-posts",
-      "title": "LinkedIn still has a ton of AI posts",
-      "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg.",
-      "analysis": "政府、国安和监管相关内容会影响模型公司的销售边界、合规成本和跨境可用性。",
-      "category": "policy",
-      "categoryLabel": "监管",
-      "impact": "medium",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-03T17:30:05.000Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-      "tags": [
-        "监管",
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "nvidia-blog-nvidia-s-sam-stanwyck-super-intelligence-simulation-and-error-correc",
-      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-      "summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C.",
-      "analysis": "训练数据来源从网页文本扩展到游戏和仿真环境，意味着模型公司会继续寻找更结构化、更可控的数据供给。",
-      "category": "chips",
-      "categoryLabel": "芯片",
-      "impact": "medium",
-      "source": {
-        "name": "NVIDIA Blog",
-        "type": "Official"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-03T17:43:50.000Z",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
-      "tags": [
-        "芯片",
-        "NVIDIA"
-      ]
-    },
-    {
-      "id": "the-verge-ai-bitcoin-prices-plunge-after-warnings-of-ai-cryptography-risks",
-      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-      "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed A...",
-      "analysis": "政府、国安和监管相关内容会影响模型公司的销售边界、合规成本和跨境可用性。",
-      "category": "safety",
-      "categoryLabel": "安全",
-      "impact": "high",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-03T15:17:40.000Z",
-      "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-      "tags": [
-        "安全",
-        "OpenAI",
-        "Anthropic",
-        "Google"
-      ]
-    },
-    {
-      "id": "google-ai-3-gemini-holiday-trends-and-prompts-to-try",
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-      "analysis": "模型新闻需要结合价格、延迟、上下文、工具调用和真实任务稳定性评估，单一榜单不足以判断产品竞争力。",
-      "category": "models",
-      "categoryLabel": "大模型",
-      "impact": "high",
-      "source": {
-        "name": "Google AI Blog",
-        "type": "Official"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-03T14:00:00.000Z",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "tags": [
-        "大模型",
-        "Google",
-        "多模态"
       ]
     }
   ],
