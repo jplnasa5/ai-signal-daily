@@ -1,14 +1,14 @@
 {
-  "editionDate": "2026-12-05",
-  "generatedAt": "2026-12-05T04:46:06.180Z",
-  "windowStart": "2026-12-04T04:46:06.180Z",
-  "windowEnd": "2026-12-05T04:46:06.180Z",
+  "editionDate": "2026-12-06",
+  "generatedAt": "2026-12-06T04:20:06.821Z",
+  "windowStart": "2026-12-05T04:20:06.821Z",
+  "windowEnd": "2026-12-06T04:20:06.821Z",
   "summary": "过去 24 小时 AI 新闻按技术、模型、商业、投资、安全与监管聚合。页面优先展示影响力高、来源清晰、并且能解释后续产业意义的信号。",
   "metrics": {
     "stories": 14,
     "sources": 8,
     "xSignals": 6,
-    "investmentMentions": 10
+    "investmentMentions": 8
   },
   "keylines": [
     {
@@ -26,6 +26,128 @@
   ],
   "stories": [
     {
+      "id": "techcrunch-ai-openai-and-anthropic-say-newfound-cryptography-vulnerabilities-are",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "analysis": "安全与真实性议题正在从原则讨论进入可执行工具，媒体、平台和企业需要更快识别合成内容与自动化攻击。",
+      "category": "safety",
+      "categoryLabel": "安全",
+      "impact": "high",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-05T20:22:40.000Z",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "tags": [
+        "安全",
+        "OpenAI",
+        "Anthropic"
+      ]
+    },
+    {
+      "id": "the-verge-ai-openai-and-anthropic-found-weaknesses-in-internet-cryptography",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security.",
+      "analysis": "政府、国安和监管相关内容会影响模型公司的销售边界、合规成本和跨境可用性。",
+      "category": "safety",
+      "categoryLabel": "安全",
+      "impact": "high",
+      "source": {
+        "name": "The Verge AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-05T19:52:40.000Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "tags": [
+        "安全",
+        "OpenAI",
+        "Anthropic",
+        "监管"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-youtube-says-it-s-cutting-off-fully-ai-tracks-from-subscription-pa",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "analysis": "这条新闻属于商业化信号，后续重点是它是否进入高频工作流，并形成稳定付费或留存。",
+      "category": "business",
+      "categoryLabel": "商业",
+      "impact": "medium",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-05T18:51:03.000Z",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "tags": [
+        "商业"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-jensen-huang-does-not-recall",
+      "title": "Jensen Huang does not recall",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "analysis": "芯片、模型套件和 Agent 编排框架一起出现时，重点不是单点性能，而是端到端推理成本、部署效率和生态绑定。",
+      "category": "chips",
+      "categoryLabel": "芯片",
+      "impact": "medium",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-05T16:45:11.000Z",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "tags": [
+        "芯片",
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "the-verge-ai-how-to-train-your-robot-with-odyssey-ceo-oliver-cameron",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron.",
+      "analysis": "AI 编程工具竞争正在进入大型迁移和多步骤修复场景，差异会体现在代码库理解、权限控制和可审计输出。",
+      "category": "models",
+      "categoryLabel": "大模型",
+      "impact": "high",
+      "source": {
+        "name": "The Verge AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-05T14:09:12.000Z",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "tags": [
+        "大模型"
+      ]
+    },
+    {
+      "id": "openai-joint-statement-from-openai-and-anthropic-on-recent-advances-in-cryptogra",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "analysis": "模型新闻需要结合价格、延迟、上下文、工具调用和真实任务稳定性评估，单一榜单不足以判断产品竞争力。",
+      "category": "business",
+      "categoryLabel": "商业",
+      "impact": "low",
+      "source": {
+        "name": "OpenAI News",
+        "type": "Official"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "tags": [
+        "商业",
+        "OpenAI",
+        "Anthropic"
+      ]
+    },
+    {
       "id": "techcrunch-ai-in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-cont",
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
@@ -38,7 +160,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-05T01:29:08.000Z",
+      "publishedAt": "2026-12-06T03:05:06.821Z",
       "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
       "tags": [
         "芯片",
@@ -58,7 +180,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-05T00:14:47.000Z",
+      "publishedAt": "2026-12-06T01:50:06.821Z",
       "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
       "tags": [
         "大模型",
@@ -78,7 +200,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-04T22:07:35.000Z",
+      "publishedAt": "2026-12-06T00:35:06.821Z",
       "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
       "tags": [
         "芯片"
@@ -97,7 +219,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-04T22:09:09.000Z",
+      "publishedAt": "2026-12-05T23:20:06.821Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
       "tags": [
         "商业"
@@ -116,7 +238,7 @@
         "type": "Official"
       },
       "region": "US",
-      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "publishedAt": "2026-12-05T22:05:06.821Z",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
       "tags": [
         "大模型",
@@ -137,7 +259,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-04T17:44:43.000Z",
+      "publishedAt": "2026-12-05T20:50:06.821Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
       "tags": [
         "投资",
@@ -158,7 +280,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-04T21:02:42.000Z",
+      "publishedAt": "2026-12-05T19:35:06.821Z",
       "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
       "tags": [
         "技术",
@@ -178,129 +300,11 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-04T18:52:15.000Z",
+      "publishedAt": "2026-12-05T18:20:06.821Z",
       "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
       "tags": [
         "芯片",
         "NVIDIA"
-      ]
-    },
-    {
-      "id": "the-verge-ai-silicon-valley-is-this-your-king",
-      "title": "Silicon Valley, is this your king?",
-      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated suppl...",
-      "analysis": "芯片、模型套件和 Agent 编排框架一起出现时，重点不是单点性能，而是端到端推理成本、部署效率和生态绑定。",
-      "category": "chips",
-      "categoryLabel": "芯片",
-      "impact": "medium",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-04T19:15:02.000Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "tags": [
-        "芯片",
-        "NVIDIA"
-      ]
-    },
-    {
-      "id": "the-verge-ai-trump-is-flip-flopping-on-jensen-huang-or-is-he",
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thi...",
-      "analysis": "版权诉讼的焦点正在从训练原则转向证据、数据集和输出归因，这会直接影响模型公司的合规成本与数据策略。",
-      "category": "chips",
-      "categoryLabel": "芯片",
-      "impact": "medium",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-04T18:45:03.000Z",
-      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "tags": [
-        "芯片",
-        "NVIDIA"
-      ]
-    },
-    {
-      "id": "the-verge-ai-doordash-systems-were-hacked-using-automated-ai-tools",
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November.",
-      "analysis": "安全与真实性议题正在从原则讨论进入可执行工具，媒体、平台和企业需要更快识别合成内容与自动化攻击。",
-      "category": "safety",
-      "categoryLabel": "安全",
-      "impact": "high",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-04T17:11:26.000Z",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "tags": [
-        "安全"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-      "analysis": "这条新闻属于商业化信号，后续重点是它是否进入高频工作流，并形成稳定付费或留存。",
-      "category": "business",
-      "categoryLabel": "商业",
-      "impact": "low",
-      "source": {
-        "name": "TechCrunch AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-04T13:00:00.000Z",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "tags": [
-        "商业",
-        "Agent"
-      ]
-    },
-    {
-      "id": "mit-tr-ai-the-download-air-breathing-satellites-and-ai-s-drug-industry-takeover",
-      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.",
-      "analysis": "这条新闻属于商业化信号，后续重点是它是否进入高频工作流，并形成稳定付费或留存。",
-      "category": "business",
-      "categoryLabel": "商业",
-      "impact": "low",
-      "source": {
-        "name": "MIT Technology Review",
-        "type": "Research media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-04T13:10:00.000Z",
-      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
-      "tags": [
-        "商业"
-      ]
-    },
-    {
-      "id": "the-verge-ai-ai-video-can-now-reframe-reality-making-it-harder-than-ever-to-tell",
-      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-      "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea.",
-      "analysis": "消费级影像产品正在把生成式 AI 做成低门槛编辑能力，真正考验的是效果稳定性、版权边界和用户是否高频使用。",
-      "category": "business",
-      "categoryLabel": "商业",
-      "impact": "low",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-04T13:20:48.000Z",
-      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-      "tags": [
-        "商业",
-        "多模态"
       ]
     }
   ],
@@ -363,7 +367,7 @@
     }
   ],
   "watchlist": [
-    "OpenAI、NVIDIA 是否发布新的 API、价格或企业访问策略",
+    "OpenAI、Anthropic、NVIDIA 是否发布新的 API、价格或企业访问策略",
     "X 高热讨论是否被主流媒体确认，还是停留在圈层争议",
     "AI 数据中心和芯片供应是否出现新的融资、电力或交付约束",
     "监管机构是否把 AI 安全、版权、金融建议或出口限制推进到执法层面"
