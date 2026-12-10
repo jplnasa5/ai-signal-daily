@@ -1,8 +1,8 @@
 {
-  "editionDate": "2026-12-09",
-  "generatedAt": "2026-12-09T08:01:20.681Z",
-  "windowStart": "2026-12-08T08:01:20.681Z",
-  "windowEnd": "2026-12-09T08:01:20.681Z",
+  "editionDate": "2026-12-10",
+  "generatedAt": "2026-12-10T11:35:56.349Z",
+  "windowStart": "2026-12-09T11:35:56.349Z",
+  "windowEnd": "2026-12-10T11:35:56.349Z",
   "summary": "过去 24 小时 AI 新闻按技术、模型、商业、投资、安全与监管聚合。页面优先展示影响力高、来源清晰、并且能解释后续产业意义的信号。",
   "metrics": {
     "stories": 14,
@@ -12,8 +12,8 @@
   },
   "keylines": [
     {
-      "title": "芯片是今日主轴",
-      "text": "过去 24 小时里，芯片相关内容占比最高，说明媒体报道和社交讨论正在向这一方向集中。"
+      "title": "商业是今日主轴",
+      "text": "过去 24 小时里，商业相关内容占比最高，说明媒体报道和社交讨论正在向这一方向集中。"
     },
     {
       "title": "Grok / xAI带动 X 讨论",
@@ -26,30 +26,89 @@
   ],
   "stories": [
     {
-      "id": "techcrunch-ai-microsoft-calls-for-ai-laws-warning-that-agents-are-slipping-out-o",
-      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand.",
-      "analysis": "政府、国安和监管相关内容会影响模型公司的销售边界、合规成本和跨境可用性。",
+      "id": "mit-tr-ai-the-ev-transition-is-coming-what-happens-to-gas-stations",
+      "title": "The EV transition is coming. What happens to gas stations?",
+      "summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city.",
+      "analysis": "这类观点把 AGI 路线之争重新拉回训练数据和世界模型问题：只扩大文本模型，未必能补足物理世界经验。",
+      "category": "research",
+      "categoryLabel": "技术",
+      "impact": "medium",
+      "source": {
+        "name": "MIT Technology Review",
+        "type": "Research media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-10T11:00:00.000Z",
+      "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
+      "tags": [
+        "技术"
+      ]
+    },
+    {
+      "id": "google-ai-try-your-google-ai-ultra-plan-in-eligible-coding-agents",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "analysis": "AI 编程工具竞争正在进入大型迁移和多步骤修复场景，差异会体现在代码库理解、权限控制和可审计输出。",
       "category": "policy",
       "categoryLabel": "监管",
+      "impact": "medium",
+      "source": {
+        "name": "Google AI Blog",
+        "type": "Official"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-09T22:30:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "tags": [
+        "监管",
+        "Google",
+        "Agent",
+        "多模态"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-ca",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+      "analysis": "这条新闻属于商业化信号，后续重点是它是否进入高频工作流，并形成稳定付费或留存。",
+      "category": "business",
+      "categoryLabel": "商业",
       "impact": "medium",
       "source": {
         "name": "TechCrunch AI",
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-08T23:06:51.000Z",
-      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "publishedAt": "2026-12-10T02:00:00.000Z",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
       "tags": [
-        "监管",
-        "Agent"
+        "商业"
       ]
     },
     {
-      "id": "the-verge-ai-anthropic-blocks-claude-from-cybersecurity-research-that-could-crac",
-      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security.",
-      "analysis": "新模型发布不只看参数或跑分，还要看它在安全、工具调用和企业工作流里的稳定增益是否足以推动迁移。",
+      "id": "techcrunch-ai-world-mechanics-launches-with-30-million-to-peer-inside-the-ai-tha",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "analysis": "机器人方向的关键是用低成本数据补足真实世界采集瓶颈，游戏、仿真和交互轨迹可能成为物理 AI 的训练燃料。",
+      "category": "business",
+      "categoryLabel": "商业",
+      "impact": "medium",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-09T21:17:22.000Z",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "tags": [
+        "商业"
+      ]
+    },
+    {
+      "id": "the-verge-ai-openai-says-chatgpt-has-new-interventions-for-conversations-involvi",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access.",
+      "analysis": "语音模型的体验差距会体现在延迟、自然停顿、噪声环境和多轮上下文保持，而不是单句生成质量。",
       "category": "safety",
       "categoryLabel": "安全",
       "impact": "high",
@@ -58,39 +117,101 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-08T21:31:00.000Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "publishedAt": "2026-12-09T23:19:04.000Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
       "tags": [
         "安全",
-        "Anthropic",
-        "监管"
+        "OpenAI"
       ]
     },
     {
-      "id": "the-verge-ai-doj-links-megaspeed-to-alleged-nvidia-chip-smuggling",
-      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times.",
-      "analysis": "版权诉讼的焦点正在从训练原则转向证据、数据集和输出归因，这会直接影响模型公司的合规成本与数据策略。",
+      "id": "techcrunch-ai-nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+      "analysis": "芯片、模型套件和 Agent 编排框架一起出现时，重点不是单点性能，而是端到端推理成本、部署效率和生态绑定。",
       "category": "chips",
       "categoryLabel": "芯片",
       "impact": "medium",
       "source": {
-        "name": "The Verge AI",
+        "name": "TechCrunch AI",
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-08T20:23:37.000Z",
-      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "publishedAt": "2026-12-10T00:38:14.000Z",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
       "tags": [
         "芯片",
-        "NVIDIA"
+        "NVIDIA",
+        "企业 AI"
       ]
     },
     {
-      "id": "techcrunch-ai-concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers",
-      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch.",
-      "analysis": "这类观点把 AGI 路线之争重新拉回训练数据和世界模型问题：只扩大文本模型，未必能补足物理世界经验。",
+      "id": "openai-openai-and-moonshot-partner-to-introduce-earlier-interventions-to-help-pr",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "analysis": "语音交互的重点从“能说话”转向打断、停顿、轮次管理和实时性，这会直接影响助手在日常场景里的可用性。",
+      "category": "models",
+      "categoryLabel": "大模型",
+      "impact": "high",
+      "source": {
+        "name": "OpenAI News",
+        "type": "Official"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-09T18:00:00.000Z",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "tags": [
+        "大模型",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "openai-how-mazda-and-openai-are-rethinking-automotive-design-with-astra",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "analysis": "训练数据来源从网页文本扩展到游戏和仿真环境，意味着模型公司会继续寻找更结构化、更可控的数据供给。",
+      "category": "research",
+      "categoryLabel": "技术",
+      "impact": "low",
+      "source": {
+        "name": "OpenAI News",
+        "type": "Official"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-09T16:00:00.000Z",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "tags": [
+        "技术",
+        "OpenAI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-former-product-chief-at-x-launches-trust-infrastructure-startup-ca",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "analysis": "用自家 Agent 完成融资是强营销信号，但真正的验证在于企业客户是否愿意把高价值流程交给同类自动化系统。",
+      "category": "business",
+      "categoryLabel": "商业",
+      "impact": "low",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-09T22:26:39.000Z",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "tags": [
+        "商业",
+        "Agent",
+        "数据中心"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "analysis": "用自家 Agent 完成融资是强营销信号，但真正的验证在于企业客户是否愿意把高价值流程交给同类自动化系统。",
       "category": "investment",
       "categoryLabel": "投资",
       "impact": "high",
@@ -99,18 +220,36 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-08T20:32:13.000Z",
-      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "publishedAt": "2026-12-09T22:19:32.000Z",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
       "tags": [
-        "投资",
-        "Agent",
-        "企业 AI"
+        "投资"
       ]
     },
     {
-      "id": "techcrunch-ai-anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely",
-      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "id": "techcrunch-ai-nvidia-has-reduced-ceo-jensen-huang-s-salary-to-1",
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+      "analysis": "芯片、模型套件和 Agent 编排框架一起出现时，重点不是单点性能，而是端到端推理成本、部署效率和生态绑定。",
+      "category": "chips",
+      "categoryLabel": "芯片",
+      "impact": "medium",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-09T21:48:56.000Z",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "tags": [
+        "芯片",
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-claude-s-new-explore-page-will-let-you-find-artifacts-created-by-y",
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "summary": "Anthropic is also releasing a curated page of public artifacts.",
       "analysis": "模型新闻需要结合价格、延迟、上下文、工具调用和真实任务稳定性评估，单一榜单不足以判断产品竞争力。",
       "category": "models",
       "categoryLabel": "大模型",
@@ -120,195 +259,52 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-08T19:45:07.000Z",
-      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "publishedAt": "2026-12-09T19:00:00.000Z",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
       "tags": [
         "大模型",
         "Anthropic"
       ]
     },
     {
-      "id": "openai-scaling-a-coordinated-response-to-critical-vulnerabilities",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "analysis": "AI 编程工具竞争正在进入大型迁移和多步骤修复场景，差异会体现在代码库理解、权限控制和可审计输出。",
-      "category": "safety",
-      "categoryLabel": "安全",
+      "id": "techcrunch-ai-senator-hawley-introduces-a-data-center-moratorium-bill-the-first-",
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+      "analysis": "资本与基础设施信号要和现金流、电力、算力利用率一起看，热度本身不等于可持续商业回报。",
+      "category": "investment",
+      "categoryLabel": "投资",
       "impact": "high",
-      "source": {
-        "name": "OpenAI News",
-        "type": "Official"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-08T18:00:00.000Z",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "tags": [
-        "安全",
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "nvidia-blog-perplexity-computer-runs-on-nvidia-accelerated-computing-speeding-pr",
-      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-      "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.",
-      "analysis": "AI 投资回报讨论正在从愿景转向财务验证，企业会更关注单位成本、流程改造深度和可量化生产率提升。",
-      "category": "chips",
-      "categoryLabel": "芯片",
-      "impact": "medium",
-      "source": {
-        "name": "NVIDIA Blog",
-        "type": "Official"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-08T16:12:03.000Z",
-      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
-      "tags": [
-        "芯片",
-        "NVIDIA",
-        "Agent"
-      ]
-    },
-    {
-      "id": "google-ai-see-what-worked-in-2026-before-you-plan-2027-with-ask-advisor-in-googl",
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-      "analysis": "高管变动会影响 OpenAI 在 AGI、消费产品和商业化之间的资源分配，短期要看继任安排和关键团队稳定性。",
-      "category": "models",
-      "categoryLabel": "大模型",
-      "impact": "high",
-      "source": {
-        "name": "Google AI Blog",
-        "type": "Official"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-08T17:00:00.000Z",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "tags": [
-        "大模型",
-        "Google",
-        "多模态"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-interesting-fact-nvidia-took-enron-s-place-on-the-s-p-500",
-      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
-      "analysis": "芯片、模型套件和 Agent 编排框架一起出现时，重点不是单点性能，而是端到端推理成本、部署效率和生态绑定。",
-      "category": "chips",
-      "categoryLabel": "芯片",
-      "impact": "medium",
       "source": {
         "name": "TechCrunch AI",
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-08T20:08:46.000Z",
-      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "publishedAt": "2026-12-09T20:53:13.000Z",
+      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
       "tags": [
-        "芯片",
-        "NVIDIA"
+        "投资",
+        "数据中心",
+        "监管"
       ]
     },
     {
-      "id": "techcrunch-ai-us-charges-3-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed",
-      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-      "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
-      "analysis": "芯片、模型套件和 Agent 编排框架一起出现时，重点不是单点性能，而是端到端推理成本、部署效率和生态绑定。",
-      "category": "chips",
-      "categoryLabel": "芯片",
-      "impact": "medium",
-      "source": {
-        "name": "TechCrunch AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-08T17:00:38.000Z",
-      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-      "tags": [
-        "芯片",
-        "NVIDIA"
-      ]
-    },
-    {
-      "id": "google-ai-create-and-edit-images-in-search-with-nano-banana-3-our-best-image-mod",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-      "analysis": "消费级影像产品正在把生成式 AI 做成低门槛编辑能力，真正考验的是效果稳定性、版权边界和用户是否高频使用。",
-      "category": "models",
-      "categoryLabel": "大模型",
-      "impact": "high",
-      "source": {
-        "name": "Google AI Blog",
-        "type": "Official"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-08T17:00:00.000Z",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "tags": [
-        "大模型",
-        "Google",
-        "多模态"
-      ]
-    },
-    {
-      "id": "the-verge-ai-canva-s-new-ai-agent-can-design-across-its-entire-platform",
-      "title": "Canva’s new AI agent can design across its entire platform",
-      "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently.",
-      "analysis": "消费级影像产品正在把生成式 AI 做成低门槛编辑能力，真正考验的是效果稳定性、版权边界和用户是否高频使用。",
-      "category": "business",
-      "categoryLabel": "商业",
-      "impact": "low",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-08T17:26:06.000Z",
-      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-      "tags": [
-        "商业",
-        "Agent",
-        "多模态"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-it",
-      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-      "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
-      "analysis": "模型托管关系会牵动算力、商业竞争和数据控制权，供应方承诺之外还要看合同约束与平台中立性。",
+      "id": "google-ai-we-re-co-designing-an-ai-research-assistant-for-policymakers",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "analysis": "政府、国安和监管相关内容会影响模型公司的销售边界、合规成本和跨境可用性。",
       "category": "policy",
       "categoryLabel": "监管",
       "impact": "medium",
       "source": {
-        "name": "TechCrunch AI",
-        "type": "Tech media"
+        "name": "Google AI Blog",
+        "type": "Official"
       },
       "region": "US",
-      "publishedAt": "2026-12-08T15:01:22.000Z",
-      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "publishedAt": "2026-12-09T17:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
       "tags": [
         "监管",
-        "OpenAI",
-        "xAI"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-to",
-      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-      "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
-      "analysis": "消费级影像产品正在把生成式 AI 做成低门槛编辑能力，真正考验的是效果稳定性、版权边界和用户是否高频使用。",
-      "category": "business",
-      "categoryLabel": "商业",
-      "impact": "low",
-      "source": {
-        "name": "TechCrunch AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-08T18:04:02.000Z",
-      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-      "tags": [
-        "商业",
+        "Google",
         "多模态"
       ]
     }
@@ -372,7 +368,7 @@
     }
   ],
   "watchlist": [
-    "OpenAI、Anthropic、Google、NVIDIA、xAI 是否发布新的 API、价格或企业访问策略",
+    "OpenAI、Anthropic、Google、NVIDIA 是否发布新的 API、价格或企业访问策略",
     "X 高热讨论是否被主流媒体确认，还是停留在圈层争议",
     "AI 数据中心和芯片供应是否出现新的融资、电力或交付约束",
     "监管机构是否把 AI 安全、版权、金融建议或出口限制推进到执法层面"
