@@ -1,8 +1,8 @@
 {
-  "editionDate": "2026-12-12",
-  "generatedAt": "2026-12-12T12:30:27.327Z",
-  "windowStart": "2026-12-11T12:30:27.327Z",
-  "windowEnd": "2026-12-12T12:30:27.327Z",
+  "editionDate": "2026-12-13",
+  "generatedAt": "2026-12-13T10:19:48.075Z",
+  "windowStart": "2026-12-12T10:19:48.075Z",
+  "windowEnd": "2026-12-13T10:19:48.075Z",
   "summary": "过去 24 小时 AI 新闻按技术、模型、商业、投资、安全与监管聚合。页面优先展示影响力高、来源清晰、并且能解释后续产业意义的信号。",
   "metrics": {
     "stories": 14,
@@ -26,6 +26,90 @@
   ],
   "stories": [
     {
+      "id": "techcrunch-ai-ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "analysis": "安全与真实性议题正在从原则讨论进入可执行工具，媒体、平台和企业需要更快识别合成内容与自动化攻击。",
+      "category": "safety",
+      "categoryLabel": "安全",
+      "impact": "high",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-12T18:00:00.000Z",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "tags": [
+        "安全",
+        "OpenAI",
+        "Anthropic",
+        "监管"
+      ]
+    },
+    {
+      "id": "the-verge-ai-openai-s-new-water-and-power-numbers-are-missing-the-big-picture",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities.",
+      "analysis": "资本与基础设施信号要和现金流、电力、算力利用率一起看，热度本身不等于可持续商业回报。",
+      "category": "investment",
+      "categoryLabel": "投资",
+      "impact": "high",
+      "source": {
+        "name": "The Verge AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-12T17:24:57.000Z",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "tags": [
+        "投资",
+        "OpenAI",
+        "数据中心"
+      ]
+    },
+    {
+      "id": "the-verge-ai-researchers-derailed-ai-cyberattacks-with-video-games",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks.",
+      "analysis": "训练数据来源从网页文本扩展到游戏和仿真环境，意味着模型公司会继续寻找更结构化、更可控的数据供给。",
+      "category": "safety",
+      "categoryLabel": "安全",
+      "impact": "high",
+      "source": {
+        "name": "The Verge AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-12T19:13:34.000Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "tags": [
+        "安全",
+        "Agent",
+        "多模态"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-openai-reportedly-sees-major-revenue-slowdown",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "analysis": "模型新闻需要结合价格、延迟、上下文、工具调用和真实任务稳定性评估，单一榜单不足以判断产品竞争力。",
+      "category": "business",
+      "categoryLabel": "商业",
+      "impact": "low",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-12T17:27:55.000Z",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "tags": [
+        "商业",
+        "OpenAI"
+      ]
+    },
+    {
       "id": "the-verge-ai-openai-says-gpt-6-3-astra-now-natively-understands-video-and-audio",
       "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
       "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time.",
@@ -38,7 +122,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-11T21:05:42.000Z",
+      "publishedAt": "2026-12-13T09:04:48.075Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
       "tags": [
         "大模型",
@@ -59,7 +143,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-12T00:11:21.000Z",
+      "publishedAt": "2026-12-13T07:49:48.075Z",
       "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
       "tags": [
         "大模型",
@@ -79,7 +163,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-11T23:13:05.000Z",
+      "publishedAt": "2026-12-13T06:34:48.075Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
       "tags": [
         "商业",
@@ -99,7 +183,7 @@
         "type": "Official"
       },
       "region": "US",
-      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "publishedAt": "2026-12-13T05:19:48.075Z",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "tags": [
         "大模型",
@@ -119,7 +203,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-11T22:14:33.000Z",
+      "publishedAt": "2026-12-13T04:04:48.075Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
       "tags": [
         "商业"
@@ -138,7 +222,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-11T20:57:05.000Z",
+      "publishedAt": "2026-12-13T02:49:48.075Z",
       "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
       "tags": [
         "投资",
@@ -159,7 +243,7 @@
         "type": "Research media"
       },
       "region": "US",
-      "publishedAt": "2026-12-11T13:10:00.000Z",
+      "publishedAt": "2026-12-13T01:34:48.075Z",
       "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
       "tags": [
         "芯片",
@@ -179,7 +263,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-11T16:10:27.000Z",
+      "publishedAt": "2026-12-13T00:19:48.075Z",
       "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
       "tags": [
         "投资",
@@ -199,7 +283,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-11T16:05:06.000Z",
+      "publishedAt": "2026-12-12T23:04:48.075Z",
       "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
       "tags": [
         "安全"
@@ -218,90 +302,10 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-11T14:24:25.000Z",
+      "publishedAt": "2026-12-12T21:49:48.075Z",
       "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
       "tags": [
         "大模型"
-      ]
-    },
-    {
-      "id": "mit-tr-ai-ai-is-infiltrating-ivf-we-don-t-know-if-it-s-actually-helping",
-      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-      "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies.",
-      "analysis": "这条新闻属于商业化信号，后续重点是它是否进入高频工作流，并形成稳定付费或留存。",
-      "category": "business",
-      "categoryLabel": "商业",
-      "impact": "medium",
-      "source": {
-        "name": "MIT Technology Review",
-        "type": "Research media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-12T11:15:27.327Z",
-      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-      "tags": [
-        "商业"
-      ]
-    },
-    {
-      "id": "the-verge-ai-after-outcry-chamberlain-decides-it-doesn-t-own-your-data",
-      "title": "After outcry, Chamberlain decides it doesn’t own your data",
-      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for C...",
-      "analysis": "这条新闻属于技术路线信号，后续重点是可复现性、工程成本和是否能被开源或商业系统快速吸收。",
-      "category": "research",
-      "categoryLabel": "技术",
-      "impact": "medium",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-12T10:00:27.327Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "tags": [
-        "技术"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "analysis": "用自家 Agent 完成融资是强营销信号，但真正的验证在于企业客户是否愿意把高价值流程交给同类自动化系统。",
-      "category": "business",
-      "categoryLabel": "商业",
-      "impact": "medium",
-      "source": {
-        "name": "TechCrunch AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-12T08:45:27.327Z",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "tags": [
-        "商业",
-        "Agent"
-      ]
-    },
-    {
-      "id": "the-verge-ai-the-homeview-s-first-big-update-lets-you-chat-with-ai-assistants-li",
-      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.",
-      "analysis": "语音模型的体验差距会体现在延迟、自然停顿、噪声环境和多轮上下文保持，而不是单句生成质量。",
-      "category": "models",
-      "categoryLabel": "大模型",
-      "impact": "high",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-12T07:30:27.327Z",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "tags": [
-        "大模型",
-        "OpenAI",
-        "Anthropic",
-        "Google"
       ]
     }
   ],
