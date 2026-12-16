@@ -1,14 +1,14 @@
 {
   "editionDate": "2026-12-16",
-  "generatedAt": "2026-12-15T17:04:55.018Z",
-  "windowStart": "2026-12-14T17:04:55.018Z",
-  "windowEnd": "2026-12-15T17:04:55.018Z",
+  "generatedAt": "2026-12-16T10:20:13.959Z",
+  "windowStart": "2026-12-15T10:20:13.959Z",
+  "windowEnd": "2026-12-16T10:20:13.959Z",
   "summary": "过去 24 小时 AI 新闻按技术、模型、商业、投资、安全与监管聚合。页面优先展示影响力高、来源清晰、并且能解释后续产业意义的信号。",
   "metrics": {
     "stories": 14,
     "sources": 8,
     "xSignals": 6,
-    "investmentMentions": 10
+    "investmentMentions": 7
   },
   "keylines": [
     {
@@ -26,31 +26,131 @@
   ],
   "stories": [
     {
-      "id": "google-ai-how-scientists-really-use-ai-according-to-new-data",
-      "title": "How scientists really use AI, according to new data",
-      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
-      "analysis": "这条新闻属于技术路线信号，后续重点是可复现性、工程成本和是否能被开源或商业系统快速吸收。",
+      "id": "mit-tr-ai-introducing-ai-work",
+      "title": "Introducing AI @ Work",
+      "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI.",
+      "analysis": "这条新闻属于商业化信号，后续重点是它是否进入高频工作流，并形成稳定付费或留存。",
+      "category": "business",
+      "categoryLabel": "商业",
+      "impact": "medium",
+      "source": {
+        "name": "MIT Technology Review",
+        "type": "Research media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "tags": [
+        "商业"
+      ]
+    },
+    {
+      "id": "openai-how-deutsche-telekom-turns-conversation-into-connection",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "analysis": "AI 编程工具竞争正在进入大型迁移和多步骤修复场景，差异会体现在代码库理解、权限控制和可审计输出。",
+      "category": "models",
+      "categoryLabel": "大模型",
+      "impact": "high",
+      "source": {
+        "name": "OpenAI News",
+        "type": "Official"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "tags": [
+        "大模型",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-allstate-finally-admits-massive-tech-outage-was-caused-by-ai-drive",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "analysis": "安全与真实性议题正在从原则讨论进入可执行工具，媒体、平台和企业需要更快识别合成内容与自动化攻击。",
+      "category": "safety",
+      "categoryLabel": "安全",
+      "impact": "high",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-15T23:48:41.000Z",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "tags": [
+        "安全"
+      ]
+    },
+    {
+      "id": "google-ai-a-more-helpful-creative-agent-in-google-flow",
+      "title": "A more helpful creative agent in Google Flow",
+      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "analysis": "消费级影像产品正在把生成式 AI 做成低门槛编辑能力，真正考验的是效果稳定性、版权边界和用户是否高频使用。",
       "category": "research",
       "categoryLabel": "技术",
-      "impact": "high",
+      "impact": "medium",
       "source": {
         "name": "Google AI Blog",
         "type": "Official"
       },
       "region": "US",
-      "publishedAt": "2026-12-15T15:00:00.000Z",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
       "tags": [
         "技术",
         "Google",
+        "Agent",
         "多模态"
       ]
     },
     {
-      "id": "the-verge-ai-former-microsoft-exec-joe-belfiore-is-back-with-a-new-ai-app",
-      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-      "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini.",
-      "analysis": "这条新闻更像模型供应链信号：OpenAI 与 Microsoft 的产品绑定会影响企业办公入口、模型议价权和未来替换成本。",
+      "id": "techcrunch-ai-goodfire-one-of-openai-s-safety-auditors-raises-200m-at-2-1b-valua",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "analysis": "安全与真实性议题正在从原则讨论进入可执行工具，媒体、平台和企业需要更快识别合成内容与自动化攻击。",
+      "category": "investment",
+      "categoryLabel": "投资",
+      "impact": "high",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-15T23:35:00.000Z",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "tags": [
+        "投资",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "openai-dynamic-weird-machine-programming",
+      "title": "Dynamic Weird Machine Programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "analysis": "AI 编程工具竞争正在进入大型迁移和多步骤修复场景，差异会体现在代码库理解、权限控制和可审计输出。",
+      "category": "safety",
+      "categoryLabel": "安全",
+      "impact": "high",
+      "source": {
+        "name": "OpenAI News",
+        "type": "Official"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "tags": [
+        "安全",
+        "OpenAI",
+        "监管"
+      ]
+    },
+    {
+      "id": "the-verge-ai-gemini-s-computer-use-is-now-free-on-mac",
+      "title": "Gemini’s computer use is now free on Mac",
+      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app.",
+      "analysis": "消费级影像产品正在把生成式 AI 做成低门槛编辑能力，真正考验的是效果稳定性、版权边界和用户是否高频使用。",
       "category": "models",
       "categoryLabel": "大模型",
       "impact": "high",
@@ -59,20 +159,137 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-15T14:48:54.000Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "publishedAt": "2026-12-15T23:20:39.000Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
       "tags": [
         "大模型",
-        "OpenAI",
-        "Anthropic",
         "Google"
       ]
     },
     {
-      "id": "techcrunch-ai-nvidia-reportedly-pauses-ai-chip-shipments-to-china",
-      "title": "Nvidia reportedly pauses AI chip shipments to China",
-      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
-      "analysis": "语音交互的重点从“能说话”转向打断、停顿、轮次管理和实时性，这会直接影响助手在日常场景里的可用性。",
+      "id": "techcrunch-ai-a-new-kind-of-cyberattack-is-targeting-coding-agents",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+      "analysis": "AI 编程工具竞争正在进入大型迁移和多步骤修复场景，差异会体现在代码库理解、权限控制和可审计输出。",
+      "category": "safety",
+      "categoryLabel": "安全",
+      "impact": "high",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-15T20:49:47.000Z",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "tags": [
+        "安全",
+        "Agent"
+      ]
+    },
+    {
+      "id": "the-verge-ai-the-new-york-times-reaches-ai-licensing-deal-with-google",
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday.",
+      "analysis": "版权诉讼的焦点正在从训练原则转向证据、数据集和输出归因，这会直接影响模型公司的合规成本与数据策略。",
+      "category": "investment",
+      "categoryLabel": "投资",
+      "impact": "high",
+      "source": {
+        "name": "The Verge AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-15T22:54:44.000Z",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "tags": [
+        "投资",
+        "Google"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-will-a-cuter-robot-get-physical-ai-into-homes-faster",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+      "analysis": "机器人方向的关键是用低成本数据补足真实世界采集瓶颈，游戏、仿真和交互轨迹可能成为物理 AI 的训练燃料。",
+      "category": "business",
+      "categoryLabel": "商业",
+      "impact": "low",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-15T20:28:45.000Z",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "tags": [
+        "商业"
+      ]
+    },
+    {
+      "id": "the-verge-ai-ai-is-getting-smarter-and-better-at-hiding-what-it-s-up-to",
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions.",
+      "analysis": "安全与真实性议题正在从原则讨论进入可执行工具，媒体、平台和企业需要更快识别合成内容与自动化攻击。",
+      "category": "safety",
+      "categoryLabel": "安全",
+      "impact": "high",
+      "source": {
+        "name": "The Verge AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-15T20:43:30.000Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "tags": [
+        "安全",
+        "Agent"
+      ]
+    },
+    {
+      "id": "the-verge-ai-muse-ai-now-has-a-windows-app",
+      "title": "Muse AI now has a Windows app",
+      "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store.",
+      "analysis": "这条新闻属于商业化信号，后续重点是它是否进入高频工作流，并形成稳定付费或留存。",
+      "category": "business",
+      "categoryLabel": "商业",
+      "impact": "low",
+      "source": {
+        "name": "The Verge AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-15T20:23:29.000Z",
+      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "tags": [
+        "商业",
+        "Agent"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-ai-agents-are-running-into-a-busywork-problem",
+      "title": "AI agents are running into a busywork problem",
+      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "analysis": "这条新闻属于商业化信号，后续重点是它是否进入高频工作流，并形成稳定付费或留存。",
+      "category": "business",
+      "categoryLabel": "商业",
+      "impact": "low",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-15T19:48:51.000Z",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "tags": [
+        "商业",
+        "Agent"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decis",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+      "analysis": "芯片、模型套件和 Agent 编排框架一起出现时，重点不是单点性能，而是端到端推理成本、部署效率和生态绑定。",
       "category": "chips",
       "categoryLabel": "芯片",
       "impact": "medium",
@@ -81,229 +298,11 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-15T15:11:14.000Z",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "publishedAt": "2026-12-15T21:34:10.000Z",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
       "tags": [
         "芯片",
-        "NVIDIA",
-        "监管"
-      ]
-    },
-    {
-      "id": "google-ai-3-things-we-learned-from-60-million-ai-interactions",
-      "title": "3 things we learned from 60 million AI interactions",
-      "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
-      "analysis": "AI 浏览器路线正在从独立产品转向插件和桌面入口，关键是 Agent 浏览是否能在权限、安全和可控性上站稳。",
-      "category": "research",
-      "categoryLabel": "技术",
-      "impact": "medium",
-      "source": {
-        "name": "Google AI Blog",
-        "type": "Official"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-15T14:00:00.000Z",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "tags": [
-        "技术",
-        "Google",
-        "多模态"
-      ]
-    },
-    {
-      "id": "the-verge-ai-public-s-new-trading-platform-is-built-around-ai",
-      "title": "Public’s new trading platform is built around AI",
-      "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in.",
-      "analysis": "这条新闻属于资本与基础设施信号，后续重点是投入规模、成本压力和真实需求是否匹配。",
-      "category": "investment",
-      "categoryLabel": "投资",
-      "impact": "high",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-15T16:03:16.000Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-      "tags": [
-        "投资"
-      ]
-    },
-    {
-      "id": "the-verge-ai-wikimedia-says-its-hardware-costs-have-tripled-and-ai-bot-traffic-i",
-      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-      "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year.",
-      "analysis": "这条新闻属于商业化信号，后续重点是它是否进入高频工作流，并形成稳定付费或留存。",
-      "category": "business",
-      "categoryLabel": "商业",
-      "impact": "medium",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-15T16:46:04.000Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-      "tags": [
-        "商业"
-      ]
-    },
-    {
-      "id": "mit-tr-ai-the-download-teaching-robots-to-move-and-the-ai-clone-economy",
-      "title": "The Download: Teaching robots to move and the AI clone economy",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move.",
-      "analysis": "机器人方向的关键是用低成本数据补足真实世界采集瓶颈，游戏、仿真和交互轨迹可能成为物理 AI 的训练燃料。",
-      "category": "business",
-      "categoryLabel": "商业",
-      "impact": "medium",
-      "source": {
-        "name": "MIT Technology Review",
-        "type": "Research media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-15T13:10:00.000Z",
-      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-      "tags": [
-        "商业"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-uk-s-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked",
-      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
-      "analysis": "这条新闻属于商业化信号，后续重点是它是否进入高频工作流，并形成稳定付费或留存。",
-      "category": "business",
-      "categoryLabel": "商业",
-      "impact": "medium",
-      "source": {
-        "name": "TechCrunch AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-15T12:41:58.000Z",
-      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "tags": [
-        "商业",
-        "Agent"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools",
-      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-      "analysis": "用自家 Agent 完成融资是强营销信号，但真正的验证在于企业客户是否愿意把高价值流程交给同类自动化系统。",
-      "category": "investment",
-      "categoryLabel": "投资",
-      "impact": "high",
-      "source": {
-        "name": "TechCrunch AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-15T14:00:00.000Z",
-      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "tags": [
-        "投资"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-neuralwatt-says-it-can-double-inference-capacity-without-new-power",
-      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-      "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-      "analysis": "资本与基础设施信号要和现金流、电力、算力利用率一起看，热度本身不等于可持续商业回报。",
-      "category": "investment",
-      "categoryLabel": "投资",
-      "impact": "high",
-      "source": {
-        "name": "TechCrunch AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-      "tags": [
-        "投资",
-        "数据中心"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-claude-now-lets-you-create-widgets-on-ios-and-android",
-      "title": "Claude now lets you create widgets on iOS and Android",
-      "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
-      "analysis": "AI 投资回报讨论正在从愿景转向财务验证，企业会更关注单位成本、流程改造深度和可量化生产率提升。",
-      "category": "models",
-      "categoryLabel": "大模型",
-      "impact": "high",
-      "source": {
-        "name": "TechCrunch AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-15T12:24:20.000Z",
-      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-      "tags": [
-        "大模型",
-        "Anthropic"
-      ]
-    },
-    {
-      "id": "openai-ai-use-is-accelerating-so-is-the-gap-between-companies",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "analysis": "这条新闻属于商业化信号，后续重点是它是否进入高频工作流，并形成稳定付费或留存。",
-      "category": "business",
-      "categoryLabel": "商业",
-      "impact": "medium",
-      "source": {
-        "name": "OpenAI News",
-        "type": "Official"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-15T06:00:00.000Z",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "tags": [
-        "商业",
-        "Agent",
-        "企业 AI"
-      ]
-    },
-    {
-      "id": "the-verge-ai-fujifilm-issues-warning-as-vibe-coded-firmware-goes-viral",
-      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-      "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend.",
-      "analysis": "AI 编程工具竞争正在进入大型迁移和多步骤修复场景，差异会体现在代码库理解、权限控制和可审计输出。",
-      "category": "business",
-      "categoryLabel": "商业",
-      "impact": "medium",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-15T11:30:59.000Z",
-      "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-      "tags": [
-        "商业"
-      ]
-    },
-    {
-      "id": "mit-tr-ai-ai-taught-robots-to-think-now-they-need-to-learn-to-move",
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching...",
-      "analysis": "机器人方向的关键是用低成本数据补足真实世界采集瓶颈，游戏、仿真和交互轨迹可能成为物理 AI 的训练燃料。",
-      "category": "business",
-      "categoryLabel": "商业",
-      "impact": "medium",
-      "source": {
-        "name": "MIT Technology Review",
-        "type": "Research media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-15T08:24:23.000Z",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "tags": [
-        "商业",
-        "多模态"
+        "NVIDIA"
       ]
     }
   ],
@@ -357,8 +356,8 @@
       "text": "模型发布仍最容易引爆讨论，但企业最终会按稳定性、成本、权限集成和数据安全来选择供应商。"
     },
     {
-      "title": "安全议题需要持续监测",
-      "text": "即使今天没有重大安全事件，Agent 普及也会放大身份权限和数据访问风险。"
+      "title": "安全窗口继续缩短",
+      "text": "AI Agent 让攻击链更自动化，防守重点需要前移到身份、权限、工具调用和数据访问异常。"
     },
     {
       "title": "资本开支影响模型竞争",
@@ -366,7 +365,7 @@
     }
   ],
   "watchlist": [
-    "OpenAI、Anthropic、Google、NVIDIA 是否发布新的 API、价格或企业访问策略",
+    "OpenAI、Google、NVIDIA 是否发布新的 API、价格或企业访问策略",
     "X 高热讨论是否被主流媒体确认，还是停留在圈层争议",
     "AI 数据中心和芯片供应是否出现新的融资、电力或交付约束",
     "监管机构是否把 AI 安全、版权、金融建议或出口限制推进到执法层面"
