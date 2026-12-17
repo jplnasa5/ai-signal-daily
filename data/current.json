@@ -1,14 +1,14 @@
 {
-  "editionDate": "2026-12-16",
-  "generatedAt": "2026-12-16T10:20:13.959Z",
-  "windowStart": "2026-12-15T10:20:13.959Z",
-  "windowEnd": "2026-12-16T10:20:13.959Z",
+  "editionDate": "2026-12-17",
+  "generatedAt": "2026-12-17T03:34:44.864Z",
+  "windowStart": "2026-12-16T03:34:44.864Z",
+  "windowEnd": "2026-12-17T03:34:44.864Z",
   "summary": "过去 24 小时 AI 新闻按技术、模型、商业、投资、安全与监管聚合。页面优先展示影响力高、来源清晰、并且能解释后续产业意义的信号。",
   "metrics": {
     "stories": 14,
     "sources": 8,
     "xSignals": 6,
-    "investmentMentions": 7
+    "investmentMentions": 9
   },
   "keylines": [
     {
@@ -26,48 +26,9 @@
   ],
   "stories": [
     {
-      "id": "mit-tr-ai-introducing-ai-work",
-      "title": "Introducing AI @ Work",
-      "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI.",
-      "analysis": "这条新闻属于商业化信号，后续重点是它是否进入高频工作流，并形成稳定付费或留存。",
-      "category": "business",
-      "categoryLabel": "商业",
-      "impact": "medium",
-      "source": {
-        "name": "MIT Technology Review",
-        "type": "Research media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-16T10:00:00.000Z",
-      "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
-      "tags": [
-        "商业"
-      ]
-    },
-    {
-      "id": "openai-how-deutsche-telekom-turns-conversation-into-connection",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "analysis": "AI 编程工具竞争正在进入大型迁移和多步骤修复场景，差异会体现在代码库理解、权限控制和可审计输出。",
-      "category": "models",
-      "categoryLabel": "大模型",
-      "impact": "high",
-      "source": {
-        "name": "OpenAI News",
-        "type": "Official"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "tags": [
-        "大模型",
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-allstate-finally-admits-massive-tech-outage-was-caused-by-ai-drive",
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "id": "techcrunch-ai-former-ai-researchers-allege-openai-and-anthropic-bent-safety-stan",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI saf...",
       "analysis": "安全与真实性议题正在从原则讨论进入可执行工具，媒体、平台和企业需要更快识别合成内容与自动化攻击。",
       "category": "safety",
       "categoryLabel": "安全",
@@ -77,218 +38,80 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-15T23:48:41.000Z",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "publishedAt": "2026-12-17T00:21:58.000Z",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
       "tags": [
-        "安全"
+        "安全",
+        "OpenAI",
+        "Anthropic"
       ]
     },
     {
-      "id": "google-ai-a-more-helpful-creative-agent-in-google-flow",
-      "title": "A more helpful creative agent in Google Flow",
-      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "id": "techcrunch-ai-meta-s-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
       "analysis": "消费级影像产品正在把生成式 AI 做成低门槛编辑能力，真正考验的是效果稳定性、版权边界和用户是否高频使用。",
-      "category": "research",
-      "categoryLabel": "技术",
+      "category": "business",
+      "categoryLabel": "商业",
       "impact": "medium",
       "source": {
-        "name": "Google AI Blog",
-        "type": "Official"
+        "name": "TechCrunch AI",
+        "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "publishedAt": "2026-12-17T01:09:22.000Z",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
       "tags": [
-        "技术",
-        "Google",
+        "商业",
         "Agent",
         "多模态"
       ]
     },
     {
-      "id": "techcrunch-ai-goodfire-one-of-openai-s-safety-auditors-raises-200m-at-2-1b-valua",
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "id": "the-verge-ai-openai-thinks-ai-agents-need-to-get-simpler",
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recentl...",
+      "analysis": "模型新闻需要结合价格、延迟、上下文、工具调用和真实任务稳定性评估，单一榜单不足以判断产品竞争力。",
+      "category": "business",
+      "categoryLabel": "商业",
+      "impact": "medium",
+      "source": {
+        "name": "The Verge AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-16T18:36:51.000Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "tags": [
+        "商业",
+        "OpenAI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-state-ags-say-they-don-t-need-new-laws-to-rein-in-frontier-ai",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
       "analysis": "安全与真实性议题正在从原则讨论进入可执行工具，媒体、平台和企业需要更快识别合成内容与自动化攻击。",
-      "category": "investment",
-      "categoryLabel": "投资",
+      "category": "safety",
+      "categoryLabel": "安全",
       "impact": "high",
       "source": {
         "name": "TechCrunch AI",
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-15T23:35:00.000Z",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "tags": [
-        "投资",
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "openai-dynamic-weird-machine-programming",
-      "title": "Dynamic Weird Machine Programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "analysis": "AI 编程工具竞争正在进入大型迁移和多步骤修复场景，差异会体现在代码库理解、权限控制和可审计输出。",
-      "category": "safety",
-      "categoryLabel": "安全",
-      "impact": "high",
-      "source": {
-        "name": "OpenAI News",
-        "type": "Official"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "publishedAt": "2026-12-16T20:48:54.000Z",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
       "tags": [
         "安全",
-        "OpenAI",
         "监管"
       ]
     },
     {
-      "id": "the-verge-ai-gemini-s-computer-use-is-now-free-on-mac",
-      "title": "Gemini’s computer use is now free on Mac",
-      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app.",
-      "analysis": "消费级影像产品正在把生成式 AI 做成低门槛编辑能力，真正考验的是效果稳定性、版权边界和用户是否高频使用。",
-      "category": "models",
-      "categoryLabel": "大模型",
-      "impact": "high",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-15T23:20:39.000Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "tags": [
-        "大模型",
-        "Google"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-a-new-kind-of-cyberattack-is-targeting-coding-agents",
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-      "analysis": "AI 编程工具竞争正在进入大型迁移和多步骤修复场景，差异会体现在代码库理解、权限控制和可审计输出。",
-      "category": "safety",
-      "categoryLabel": "安全",
-      "impact": "high",
-      "source": {
-        "name": "TechCrunch AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-15T20:49:47.000Z",
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-      "tags": [
-        "安全",
-        "Agent"
-      ]
-    },
-    {
-      "id": "the-verge-ai-the-new-york-times-reaches-ai-licensing-deal-with-google",
-      "title": "The New York Times reaches AI licensing deal with Google",
-      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday.",
-      "analysis": "版权诉讼的焦点正在从训练原则转向证据、数据集和输出归因，这会直接影响模型公司的合规成本与数据策略。",
-      "category": "investment",
-      "categoryLabel": "投资",
-      "impact": "high",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-15T22:54:44.000Z",
-      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-      "tags": [
-        "投资",
-        "Google"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-will-a-cuter-robot-get-physical-ai-into-homes-faster",
-      "title": "Will a cuter robot get physical AI into homes faster?",
-      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-      "analysis": "机器人方向的关键是用低成本数据补足真实世界采集瓶颈，游戏、仿真和交互轨迹可能成为物理 AI 的训练燃料。",
-      "category": "business",
-      "categoryLabel": "商业",
-      "impact": "low",
-      "source": {
-        "name": "TechCrunch AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-15T20:28:45.000Z",
-      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-      "tags": [
-        "商业"
-      ]
-    },
-    {
-      "id": "the-verge-ai-ai-is-getting-smarter-and-better-at-hiding-what-it-s-up-to",
-      "title": "AI is getting smarter — and better at hiding what it’s up to",
-      "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions.",
-      "analysis": "安全与真实性议题正在从原则讨论进入可执行工具，媒体、平台和企业需要更快识别合成内容与自动化攻击。",
-      "category": "safety",
-      "categoryLabel": "安全",
-      "impact": "high",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-15T20:43:30.000Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-      "tags": [
-        "安全",
-        "Agent"
-      ]
-    },
-    {
-      "id": "the-verge-ai-muse-ai-now-has-a-windows-app",
-      "title": "Muse AI now has a Windows app",
-      "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store.",
-      "analysis": "这条新闻属于商业化信号，后续重点是它是否进入高频工作流，并形成稳定付费或留存。",
-      "category": "business",
-      "categoryLabel": "商业",
-      "impact": "low",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-15T20:23:29.000Z",
-      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-      "tags": [
-        "商业",
-        "Agent"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-ai-agents-are-running-into-a-busywork-problem",
-      "title": "AI agents are running into a busywork problem",
-      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-      "analysis": "这条新闻属于商业化信号，后续重点是它是否进入高频工作流，并形成稳定付费或留存。",
-      "category": "business",
-      "categoryLabel": "商业",
-      "impact": "low",
-      "source": {
-        "name": "TechCrunch AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-15T19:48:51.000Z",
-      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-      "tags": [
-        "商业",
-        "Agent"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decis",
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+      "id": "techcrunch-ai-the-unfolding-jensen-huang-scandal-a-timeline",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
       "analysis": "芯片、模型套件和 Agent 编排框架一起出现时，重点不是单点性能，而是端到端推理成本、部署效率和生态绑定。",
       "category": "chips",
       "categoryLabel": "芯片",
@@ -298,11 +121,189 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-15T21:34:10.000Z",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "publishedAt": "2026-12-16T20:40:00.000Z",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
       "tags": [
         "芯片",
         "NVIDIA"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-muse-arrives-on-meta-ai-glasses-in-the-us",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "analysis": "语音模型的体验差距会体现在延迟、自然停顿、噪声环境和多轮上下文保持，而不是单句生成质量。",
+      "category": "business",
+      "categoryLabel": "商业",
+      "impact": "medium",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-16T20:38:07.000Z",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "tags": [
+        "商业"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "analysis": "新模型发布不只看参数或跑分，还要看它在安全、工具调用和企业工作流里的稳定增益是否足以推动迁移。",
+      "category": "investment",
+      "categoryLabel": "投资",
+      "impact": "high",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-16T18:00:00.000Z",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "tags": [
+        "投资",
+        "Agent"
+      ]
+    },
+    {
+      "id": "google-ai-advancing-frontier-cyber-defense-with-gemini-titanium",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "analysis": "新模型发布不只看参数或跑分，还要看它在安全、工具调用和企业工作流里的稳定增益是否足以推动迁移。",
+      "category": "safety",
+      "categoryLabel": "安全",
+      "impact": "high",
+      "source": {
+        "name": "Google AI Blog",
+        "type": "Official"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "tags": [
+        "安全",
+        "Google",
+        "多模态"
+      ]
+    },
+    {
+      "id": "the-verge-ai-google-scraps-plan-to-force-schools-to-allow-ai-summaries-to-use-se",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).",
+      "analysis": "政府、国安和监管相关内容会影响模型公司的销售边界、合规成本和跨境可用性。",
+      "category": "policy",
+      "categoryLabel": "监管",
+      "impact": "medium",
+      "source": {
+        "name": "The Verge AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-16T20:13:54.000Z",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "tags": [
+        "监管",
+        "Google"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "analysis": "新模型发布不只看参数或跑分，还要看它在安全、工具调用和企业工作流里的稳定增益是否足以推动迁移。",
+      "category": "investment",
+      "categoryLabel": "投资",
+      "impact": "high",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-16T19:13:34.000Z",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "tags": [
+        "投资",
+        "Agent"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settl",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+      "analysis": "这条新闻属于商业化信号，后续重点是它是否进入高频工作流，并形成稳定付费或留存。",
+      "category": "business",
+      "categoryLabel": "商业",
+      "impact": "medium",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-16T17:39:53.000Z",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "tags": [
+        "商业",
+        "Google"
+      ]
+    },
+    {
+      "id": "the-verge-ai-you-can-talk-to-muse-on-meta-s-ai-smart-glasses-now",
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name.",
+      "analysis": "这条新闻属于商业化信号，后续重点是它是否进入高频工作流，并形成稳定付费或留存。",
+      "category": "business",
+      "categoryLabel": "商业",
+      "impact": "medium",
+      "source": {
+        "name": "The Verge AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-16T18:00:15.000Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "tags": [
+        "商业"
+      ]
+    },
+    {
+      "id": "mit-tr-ai-making-data-security-an-advantage-in-the-ai-era",
+      "title": "Making data security an advantage in the AI era",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data.",
+      "analysis": "安全与真实性议题正在从原则讨论进入可执行工具，媒体、平台和企业需要更快识别合成内容与自动化攻击。",
+      "category": "safety",
+      "categoryLabel": "安全",
+      "impact": "high",
+      "source": {
+        "name": "MIT Technology Review",
+        "type": "Research media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-16T13:00:00.000Z",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "tags": [
+        "安全",
+        "企业 AI"
+      ]
+    },
+    {
+      "id": "the-verge-ai-photoshop-and-lightroom-will-let-you-disable-generative-ai",
+      "title": "Photoshop and Lightroom will let you disable generative AI",
+      "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely.",
+      "analysis": "这条新闻属于商业化信号，后续重点是它是否进入高频工作流，并形成稳定付费或留存。",
+      "category": "business",
+      "categoryLabel": "商业",
+      "impact": "medium",
+      "source": {
+        "name": "The Verge AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-16T15:45:27.000Z",
+      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "tags": [
+        "商业"
       ]
     }
   ],
@@ -365,7 +366,7 @@
     }
   ],
   "watchlist": [
-    "OpenAI、Google、NVIDIA 是否发布新的 API、价格或企业访问策略",
+    "OpenAI、Anthropic、Google、NVIDIA 是否发布新的 API、价格或企业访问策略",
     "X 高热讨论是否被主流媒体确认，还是停留在圈层争议",
     "AI 数据中心和芯片供应是否出现新的融资、电力或交付约束",
     "监管机构是否把 AI 安全、版权、金融建议或出口限制推进到执法层面"
