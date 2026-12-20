@@ -1,14 +1,14 @@
 {
-  "editionDate": "2026-12-19",
-  "generatedAt": "2026-12-19T02:45:16.517Z",
-  "windowStart": "2026-12-18T02:45:16.517Z",
-  "windowEnd": "2026-12-19T02:45:16.517Z",
+  "editionDate": "2026-12-20",
+  "generatedAt": "2026-12-20T02:26:56.927Z",
+  "windowStart": "2026-12-19T02:26:56.927Z",
+  "windowEnd": "2026-12-20T02:26:56.927Z",
   "summary": "过去 24 小时 AI 新闻按技术、模型、商业、投资、安全与监管聚合。页面优先展示影响力高、来源清晰、并且能解释后续产业意义的信号。",
   "metrics": {
     "stories": 14,
     "sources": 8,
     "xSignals": 6,
-    "investmentMentions": 4
+    "investmentMentions": 5
   },
   "keylines": [
     {
@@ -26,6 +26,84 @@
   ],
   "stories": [
     {
+      "id": "the-verge-ai-the-year-ai-got-better-and-the-backlash-got-worse",
+      "title": "The year AI got better, and the backlash got worse",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.",
+      "analysis": "模型新闻需要结合价格、延迟、上下文、工具调用和真实任务稳定性评估，单一榜单不足以判断产品竞争力。",
+      "category": "models",
+      "categoryLabel": "大模型",
+      "impact": "high",
+      "source": {
+        "name": "The Verge AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-20T00:06:08.000Z",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "tags": [
+        "大模型",
+        "Agent"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "analysis": "安全与真实性议题正在从原则讨论进入可执行工具，媒体、平台和企业需要更快识别合成内容与自动化攻击。",
+      "category": "safety",
+      "categoryLabel": "安全",
+      "impact": "high",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-19T20:05:57.000Z",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "tags": [
+        "安全",
+        "Anthropic"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controlle",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "analysis": "这条新闻属于商业化信号，后续重点是它是否进入高频工作流，并形成稳定付费或留存。",
+      "category": "business",
+      "categoryLabel": "商业",
+      "impact": "medium",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-19T20:43:28.000Z",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "tags": [
+        "商业"
+      ]
+    },
+    {
+      "id": "the-verge-ai-our-favorite-installer-things-of-2026",
+      "title": "Our favorite Installer things of 2026",
+      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.",
+      "analysis": "这条新闻属于商业化信号，后续重点是它是否进入高频工作流，并形成稳定付费或留存。",
+      "category": "business",
+      "categoryLabel": "商业",
+      "impact": "medium",
+      "source": {
+        "name": "The Verge AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-19T18:42:05.000Z",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "tags": [
+        "商业"
+      ]
+    },
+    {
       "id": "the-verge-ai-chatgpt-s-skydive-voice-control-is-now-on-windows",
       "title": "ChatGPT’s Skydive voice control is now on Windows",
       "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today.",
@@ -38,7 +116,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-18T23:04:08.000Z",
+      "publishedAt": "2026-12-20T01:11:56.927Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
       "tags": [
         "大模型",
@@ -58,7 +136,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-18T23:43:27.000Z",
+      "publishedAt": "2026-12-19T23:56:56.927Z",
       "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
       "tags": [
         "安全"
@@ -77,7 +155,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-18T20:48:26.000Z",
+      "publishedAt": "2026-12-19T22:41:56.927Z",
       "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
       "tags": [
         "安全",
@@ -98,7 +176,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-18T22:19:44.000Z",
+      "publishedAt": "2026-12-19T21:26:56.927Z",
       "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
       "tags": [
         "商业",
@@ -118,7 +196,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-18T22:37:33.000Z",
+      "publishedAt": "2026-12-19T20:11:56.927Z",
       "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
       "tags": [
         "投资",
@@ -138,7 +216,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-18T13:00:03.000Z",
+      "publishedAt": "2026-12-19T18:56:56.927Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
       "tags": [
         "大模型",
@@ -159,7 +237,7 @@
         "type": "Official"
       },
       "region": "US",
-      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "publishedAt": "2026-12-19T17:41:56.927Z",
       "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
       "tags": [
         "技术",
@@ -181,7 +259,7 @@
         "type": "Official"
       },
       "region": "US",
-      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "publishedAt": "2026-12-19T16:26:56.927Z",
       "url": "https://openai.com/index/human-oversight-of-ai-research",
       "tags": [
         "技术",
@@ -202,7 +280,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "publishedAt": "2026-12-19T15:11:56.927Z",
       "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
       "tags": [
         "大模型",
@@ -223,7 +301,7 @@
         "type": "Research media"
       },
       "region": "US",
-      "publishedAt": "2026-12-18T10:00:00.000Z",
+      "publishedAt": "2026-12-19T13:56:56.927Z",
       "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
       "tags": [
         "投资",
@@ -231,88 +309,6 @@
         "Anthropic",
         "Google",
         "数据中心"
-      ]
-    },
-    {
-      "id": "openai-how-we-built-intelligent-ui-in-chatgpt",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "analysis": "模型新闻需要结合价格、延迟、上下文、工具调用和真实任务稳定性评估，单一榜单不足以判断产品竞争力。",
-      "category": "models",
-      "categoryLabel": "大模型",
-      "impact": "high",
-      "source": {
-        "name": "OpenAI News",
-        "type": "Official"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-18T08:00:00.000Z",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "tags": [
-        "大模型",
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "openai-introducing-gpt-live-1-2-with-full-duplex-video",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "analysis": "消费级影像产品正在把生成式 AI 做成低门槛编辑能力，真正考验的是效果稳定性、版权边界和用户是否高频使用。",
-      "category": "models",
-      "categoryLabel": "大模型",
-      "impact": "high",
-      "source": {
-        "name": "OpenAI News",
-        "type": "Official"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-18T08:00:00.000Z",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "tags": [
-        "大模型",
-        "OpenAI",
-        "多模态"
-      ]
-    },
-    {
-      "id": "the-verge-ai-meta-s-massive-ai-data-center-is-putting-congress-new-permitting-la",
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants.",
-      "analysis": "AI 基础设施正在把云厂商的增长与能源压力绑在一起，后续要看算力扩张能否被电力、碳核算和效率提升消化。",
-      "category": "investment",
-      "categoryLabel": "投资",
-      "impact": "high",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-19T01:30:16.517Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "tags": [
-        "投资",
-        "数据中心",
-        "监管"
-      ]
-    },
-    {
-      "id": "the-verge-ai-people-are-going-viral-turning-gpt-6-3-astra-into-a-surveillance-ma",
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many peop...",
-      "analysis": "模型新闻需要结合价格、延迟、上下文、工具调用和真实任务稳定性评估，单一榜单不足以判断产品竞争力。",
-      "category": "models",
-      "categoryLabel": "大模型",
-      "impact": "high",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-19T00:15:16.517Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "tags": [
-        "大模型",
-        "OpenAI"
       ]
     }
   ],
