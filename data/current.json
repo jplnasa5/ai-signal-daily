@@ -1,8 +1,8 @@
 {
-  "editionDate": "2026-12-24",
-  "generatedAt": "2026-12-24T03:44:51.719Z",
-  "windowStart": "2026-12-23T03:44:51.719Z",
-  "windowEnd": "2026-12-24T03:44:51.719Z",
+  "editionDate": "2026-12-25",
+  "generatedAt": "2026-12-25T03:27:48.898Z",
+  "windowStart": "2026-12-24T03:27:48.898Z",
+  "windowEnd": "2026-12-25T03:27:48.898Z",
   "summary": "过去 24 小时 AI 新闻按技术、模型、商业、投资、安全与监管聚合。页面优先展示影响力高、来源清晰、并且能解释后续产业意义的信号。",
   "metrics": {
     "stories": 14,
@@ -26,6 +26,149 @@
   ],
   "stories": [
     {
+      "id": "techcrunch-ai-in-defense-of-openai-s-anti-capitalist-poet-ai-agents",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "analysis": "训练数据来源从网页文本扩展到游戏和仿真环境，意味着模型公司会继续寻找更结构化、更可控的数据供给。",
+      "category": "business",
+      "categoryLabel": "商业",
+      "impact": "medium",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-24T22:32:42.000Z",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "tags": [
+        "商业",
+        "OpenAI",
+        "Agent",
+        "多模态"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "analysis": "模型新闻需要结合价格、延迟、上下文、工具调用和真实任务稳定性评估，单一榜单不足以判断产品竞争力。",
+      "category": "models",
+      "categoryLabel": "大模型",
+      "impact": "high",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-24T15:00:00.000Z",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "tags": [
+        "大模型",
+        "OpenAI",
+        "Anthropic"
+      ]
+    },
+    {
+      "id": "the-verge-ai-rabbit-r1-gets-a-rebirth-with-os3-software-overhaul",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware.",
+      "analysis": "这条新闻属于商业化信号，后续重点是它是否进入高频工作流，并形成稳定付费或留存。",
+      "category": "business",
+      "categoryLabel": "商业",
+      "impact": "medium",
+      "source": {
+        "name": "The Verge AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-24T16:13:17.000Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "tags": [
+        "商业",
+        "Agent"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-why-tech-made-us-feel-insane-this-year",
+      "title": "Why tech made us feel insane this year",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "analysis": "这条新闻属于商业化信号，后续重点是它是否进入高频工作流，并形成稳定付费或留存。",
+      "category": "business",
+      "categoryLabel": "商业",
+      "impact": "low",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-24T16:01:28.000Z",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "tags": [
+        "商业"
+      ]
+    },
+    {
+      "id": "mit-tr-ai-ai-is-giving-people-an-extreme-case-of-future-shock",
+      "title": "AI is giving people an extreme case of future shock",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son.",
+      "analysis": "模型新闻需要结合价格、延迟、上下文、工具调用和真实任务稳定性评估，单一榜单不足以判断产品竞争力。",
+      "category": "models",
+      "categoryLabel": "大模型",
+      "impact": "high",
+      "source": {
+        "name": "MIT Technology Review",
+        "type": "Research media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "tags": [
+        "大模型",
+        "Anthropic"
+      ]
+    },
+    {
+      "id": "the-verge-ai-meta-employees-knew-ai-answers-might-drive-traffic-away-from-publis",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on.",
+      "analysis": "版权诉讼的焦点正在从训练原则转向证据、数据集和输出归因，这会直接影响模型公司的合规成本与数据策略。",
+      "category": "safety",
+      "categoryLabel": "安全",
+      "impact": "high",
+      "source": {
+        "name": "The Verge AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-24T13:08:03.000Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "tags": [
+        "安全",
+        "监管"
+      ]
+    },
+    {
+      "id": "the-verge-ai-openai-resumes-testing-model-that-wrote-poetry-and-held-a-wedding",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had be...",
+      "analysis": "语音交互的重点从“能说话”转向打断、停顿、轮次管理和实时性，这会直接影响助手在日常场景里的可用性。",
+      "category": "models",
+      "categoryLabel": "大模型",
+      "impact": "high",
+      "source": {
+        "name": "The Verge AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-24T10:50:37.000Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "tags": [
+        "大模型",
+        "OpenAI",
+        "Agent"
+      ]
+    },
+    {
       "id": "techcrunch-ai-inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier...",
@@ -38,7 +181,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-23T18:51:10.000Z",
+      "publishedAt": "2026-12-25T02:12:48.898Z",
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "tags": [
         "技术",
@@ -59,7 +202,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-23T22:19:38.000Z",
+      "publishedAt": "2026-12-25T00:57:48.898Z",
       "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
       "tags": [
         "安全"
@@ -78,7 +221,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-23T15:30:08.000Z",
+      "publishedAt": "2026-12-24T23:42:48.898Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
       "tags": [
         "大模型",
@@ -98,7 +241,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-23T16:24:01.000Z",
+      "publishedAt": "2026-12-24T22:27:48.898Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
       "tags": [
         "安全",
@@ -118,7 +261,7 @@
         "type": "Research media"
       },
       "region": "US",
-      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "publishedAt": "2026-12-24T21:12:48.898Z",
       "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
       "tags": [
         "商业",
@@ -139,7 +282,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-23T16:43:29.000Z",
+      "publishedAt": "2026-12-24T19:57:48.898Z",
       "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
       "tags": [
         "安全"
@@ -158,147 +301,10 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-23T16:42:13.000Z",
+      "publishedAt": "2026-12-24T18:42:48.898Z",
       "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
       "tags": [
         "商业"
-      ]
-    },
-    {
-      "id": "the-verge-ai-friend-s-ai-pendant-is-now-999-per-month",
-      "title": "Friend’s AI pendant is now $999 per month",
-      "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a n...",
-      "analysis": "用自家 Agent 完成融资是强营销信号，但真正的验证在于企业客户是否愿意把高价值流程交给同类自动化系统。",
-      "category": "business",
-      "categoryLabel": "商业",
-      "impact": "low",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-23T15:45:35.000Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "tags": [
-        "商业"
-      ]
-    },
-    {
-      "id": "mit-tr-ai-the-download-science-s-existential-ai-crisis-and-the-right-to-know",
-      "title": "The Download: Science’s existential AI crisis and the right to know",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.",
-      "analysis": "这条新闻属于技术路线信号，后续重点是可复现性、工程成本和是否能被开源或商业系统快速吸收。",
-      "category": "research",
-      "categoryLabel": "技术",
-      "impact": "low",
-      "source": {
-        "name": "MIT Technology Review",
-        "type": "Research media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-23T13:10:00.000Z",
-      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-      "tags": [
-        "技术"
-      ]
-    },
-    {
-      "id": "the-verge-ai-grammarly-settles-lawsuit-from-authors-over-its-ai-expert-review-fe",
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission.",
-      "analysis": "版权诉讼的焦点正在从训练原则转向证据、数据集和输出归因，这会直接影响模型公司的合规成本与数据策略。",
-      "category": "policy",
-      "categoryLabel": "监管",
-      "impact": "medium",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-24T02:29:51.719Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "tags": [
-        "监管"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-ai-agents-are-asking-questions-about-their-consciousness",
-      "title": "AI agents are asking questions about their consciousness",
-      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "analysis": "这条新闻属于商业化信号，后续重点是它是否进入高频工作流，并形成稳定付费或留存。",
-      "category": "business",
-      "categoryLabel": "商业",
-      "impact": "medium",
-      "source": {
-        "name": "TechCrunch AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-24T01:14:51.719Z",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "tags": [
-        "商业",
-        "Agent"
-      ]
-    },
-    {
-      "id": "openai-the-new-chatgpt-for-financial-services-gets-smarter-with-gpt-6-3-astra",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "analysis": "模型新闻需要结合价格、延迟、上下文、工具调用和真实任务稳定性评估，单一榜单不足以判断产品竞争力。",
-      "category": "models",
-      "categoryLabel": "大模型",
-      "impact": "high",
-      "source": {
-        "name": "OpenAI News",
-        "type": "Official"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-23T23:59:51.719Z",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "tags": [
-        "大模型",
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "the-verge-ai-mathematicians-challenge-openai-to-show-its-receipts",
-      "title": "Mathematicians challenge OpenAI to show its receipts",
-      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should...",
-      "analysis": "模型新闻需要结合价格、延迟、上下文、工具调用和真实任务稳定性评估，单一榜单不足以判断产品竞争力。",
-      "category": "chips",
-      "categoryLabel": "芯片",
-      "impact": "medium",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-23T22:44:51.719Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "tags": [
-        "芯片",
-        "OpenAI",
-        "Anthropic"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-friend-s-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "analysis": "用自家 Agent 完成融资是强营销信号，但真正的验证在于企业客户是否愿意把高价值流程交给同类自动化系统。",
-      "category": "models",
-      "categoryLabel": "大模型",
-      "impact": "high",
-      "source": {
-        "name": "TechCrunch AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-23T21:29:51.719Z",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "tags": [
-        "大模型"
       ]
     }
   ],
@@ -356,8 +362,8 @@
       "text": "AI Agent 让攻击链更自动化，防守重点需要前移到身份、权限、工具调用和数据访问异常。"
     },
     {
-      "title": "资本开支影响模型竞争",
-      "text": "算力合同、芯片供应和数据中心成本正在成为 AI 公司竞争力的一部分。"
+      "title": "商业化看落地深度",
+      "text": "AI 产品只有进入高频业务流程，才能从试点预算进入长期预算。"
     }
   ],
   "watchlist": [
