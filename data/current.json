@@ -1,8 +1,8 @@
 {
-  "editionDate": "2026-12-26",
-  "generatedAt": "2026-12-26T03:27:00.746Z",
-  "windowStart": "2026-12-25T03:27:00.746Z",
-  "windowEnd": "2026-12-26T03:27:00.746Z",
+  "editionDate": "2026-12-27",
+  "generatedAt": "2026-12-27T02:55:20.591Z",
+  "windowStart": "2026-12-26T02:55:20.591Z",
+  "windowEnd": "2026-12-27T02:55:20.591Z",
   "summary": "过去 24 小时 AI 新闻按技术、模型、商业、投资、安全与监管聚合。页面优先展示影响力高、来源清晰、并且能解释后续产业意义的信号。",
   "metrics": {
     "stories": 14,
@@ -12,8 +12,8 @@
   },
   "keylines": [
     {
-      "title": "安全是今日主轴",
-      "text": "过去 24 小时里，安全相关内容占比最高，说明媒体报道和社交讨论正在向这一方向集中。"
+      "title": "大模型是今日主轴",
+      "text": "过去 24 小时里，大模型相关内容占比最高，说明媒体报道和社交讨论正在向这一方向集中。"
     },
     {
       "title": "Grok / xAI带动 X 讨论",
@@ -25,6 +25,44 @@
     }
   ],
   "stories": [
+    {
+      "id": "techcrunch-ai-north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "analysis": "语音交互的重点从“能说话”转向打断、停顿、轮次管理和实时性，这会直接影响助手在日常场景里的可用性。",
+      "category": "business",
+      "categoryLabel": "商业",
+      "impact": "medium",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-26T21:30:32.000Z",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "tags": [
+        "商业"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-pus",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "analysis": "这条新闻属于模型与产品能力信号，后续重点是它能否带来开发者迁移、企业采用或明确的成本优势。",
+      "category": "models",
+      "categoryLabel": "大模型",
+      "impact": "high",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-26T18:25:12.000Z",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "tags": [
+        "大模型"
+      ]
+    },
     {
       "id": "the-verge-ai-jensen-huang-and-the-dark-side-of-the-founder-myth",
       "title": "Jensen Huang and the dark side of the founder myth",
@@ -38,7 +76,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-26T02:00:37.000Z",
+      "publishedAt": "2026-12-27T01:40:20.591Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
       "tags": [
         "芯片",
@@ -58,7 +96,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-25T23:25:29.000Z",
+      "publishedAt": "2026-12-27T00:25:20.591Z",
       "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
       "tags": [
         "安全",
@@ -78,7 +116,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-26T02:12:00.746Z",
+      "publishedAt": "2026-12-26T23:10:20.591Z",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "tags": [
         "商业",
@@ -100,7 +138,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-26T00:57:00.746Z",
+      "publishedAt": "2026-12-26T21:55:20.591Z",
       "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "tags": [
         "大模型",
@@ -121,7 +159,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-25T23:42:00.746Z",
+      "publishedAt": "2026-12-26T20:40:20.591Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
       "tags": [
         "商业",
@@ -141,7 +179,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-25T22:27:00.746Z",
+      "publishedAt": "2026-12-26T19:25:20.591Z",
       "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
       "tags": [
         "商业"
@@ -160,7 +198,7 @@
         "type": "Research media"
       },
       "region": "US",
-      "publishedAt": "2026-12-25T21:12:00.746Z",
+      "publishedAt": "2026-12-26T18:10:20.591Z",
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "tags": [
         "大模型",
@@ -180,7 +218,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-25T19:57:00.746Z",
+      "publishedAt": "2026-12-26T16:55:20.591Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
       "tags": [
         "安全",
@@ -200,7 +238,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-25T18:42:00.746Z",
+      "publishedAt": "2026-12-26T15:40:20.591Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
       "tags": [
         "大模型",
@@ -221,7 +259,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-25T17:27:00.746Z",
+      "publishedAt": "2026-12-26T14:25:20.591Z",
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "tags": [
         "技术",
@@ -242,7 +280,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-25T16:12:00.746Z",
+      "publishedAt": "2026-12-26T13:10:20.591Z",
       "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
       "tags": [
         "安全"
@@ -261,52 +299,11 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-25T14:57:00.746Z",
+      "publishedAt": "2026-12-26T11:55:20.591Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
       "tags": [
         "大模型",
         "Anthropic"
-      ]
-    },
-    {
-      "id": "the-verge-ai-anthropic-s-ai-models-could-get-better-at-evading-oversight-safety-",
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught.",
-      "analysis": "版权诉讼的焦点正在从训练原则转向证据、数据集和输出归因，这会直接影响模型公司的合规成本与数据策略。",
-      "category": "safety",
-      "categoryLabel": "安全",
-      "impact": "high",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-25T13:42:00.746Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "tags": [
-        "安全",
-        "Anthropic"
-      ]
-    },
-    {
-      "id": "mit-tr-ai-federal-surveillance-video-could-reveal-the-truth-about-border-deaths-",
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.",
-      "analysis": "这条新闻更像模型供应链信号：OpenAI 与 Microsoft 的产品绑定会影响企业办公入口、模型议价权和未来替换成本。",
-      "category": "business",
-      "categoryLabel": "商业",
-      "impact": "medium",
-      "source": {
-        "name": "MIT Technology Review",
-        "type": "Research media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-25T12:27:00.746Z",
-      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "tags": [
-        "商业",
-        "Agent",
-        "多模态"
       ]
     }
   ],
