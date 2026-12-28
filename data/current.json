@@ -1,19 +1,19 @@
 {
-  "editionDate": "2026-12-27",
-  "generatedAt": "2026-12-27T02:55:20.591Z",
-  "windowStart": "2026-12-26T02:55:20.591Z",
-  "windowEnd": "2026-12-27T02:55:20.591Z",
+  "editionDate": "2026-12-28",
+  "generatedAt": "2026-12-28T03:27:54.805Z",
+  "windowStart": "2026-12-27T03:27:54.805Z",
+  "windowEnd": "2026-12-28T03:27:54.805Z",
   "summary": "过去 24 小时 AI 新闻按技术、模型、商业、投资、安全与监管聚合。页面优先展示影响力高、来源清晰、并且能解释后续产业意义的信号。",
   "metrics": {
     "stories": 14,
     "sources": 8,
     "xSignals": 6,
-    "investmentMentions": 5
+    "investmentMentions": 6
   },
   "keylines": [
     {
-      "title": "大模型是今日主轴",
-      "text": "过去 24 小时里，大模型相关内容占比最高，说明媒体报道和社交讨论正在向这一方向集中。"
+      "title": "安全是今日主轴",
+      "text": "过去 24 小时里，安全相关内容占比最高，说明媒体报道和社交讨论正在向这一方向集中。"
     },
     {
       "title": "Grok / xAI带动 X 讨论",
@@ -25,6 +25,64 @@
     }
   ],
   "stories": [
+    {
+      "id": "techcrunch-ai-trump-warns-republicans-that-chip-export-bill-would-make-attack-on",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "analysis": "芯片、模型套件和 Agent 编排框架一起出现时，重点不是单点性能，而是端到端推理成本、部署效率和生态绑定。",
+      "category": "chips",
+      "categoryLabel": "芯片",
+      "impact": "medium",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-27T22:15:00.000Z",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "tags": [
+        "芯片"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-google-says-it-s-adding-guardrails-to-prevent-gemini-from-weakenin",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "analysis": "安全与真实性议题正在从原则讨论进入可执行工具，媒体、平台和企业需要更快识别合成内容与自动化攻击。",
+      "category": "safety",
+      "categoryLabel": "安全",
+      "impact": "high",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-27T19:32:22.000Z",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "tags": [
+        "安全",
+        "Google"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-asia-pacific-ends-2026-on-high-cyber-alert",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "analysis": "安全与真实性议题正在从原则讨论进入可执行工具，媒体、平台和企业需要更快识别合成内容与自动化攻击。",
+      "category": "safety",
+      "categoryLabel": "安全",
+      "impact": "high",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "tags": [
+        "安全"
+      ]
+    },
     {
       "id": "techcrunch-ai-north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -38,7 +96,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-26T21:30:32.000Z",
+      "publishedAt": "2026-12-28T02:12:54.805Z",
       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "tags": [
         "商业"
@@ -57,7 +115,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-26T18:25:12.000Z",
+      "publishedAt": "2026-12-28T00:57:54.805Z",
       "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
       "tags": [
         "大模型"
@@ -76,7 +134,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-27T01:40:20.591Z",
+      "publishedAt": "2026-12-27T23:42:54.805Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
       "tags": [
         "芯片",
@@ -96,7 +154,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-27T00:25:20.591Z",
+      "publishedAt": "2026-12-27T22:27:54.805Z",
       "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
       "tags": [
         "安全",
@@ -116,7 +174,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-26T23:10:20.591Z",
+      "publishedAt": "2026-12-27T21:12:54.805Z",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "tags": [
         "商业",
@@ -138,7 +196,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-26T21:55:20.591Z",
+      "publishedAt": "2026-12-27T19:57:54.805Z",
       "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "tags": [
         "大模型",
@@ -159,7 +217,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-26T20:40:20.591Z",
+      "publishedAt": "2026-12-27T18:42:54.805Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
       "tags": [
         "商业",
@@ -179,7 +237,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-26T19:25:20.591Z",
+      "publishedAt": "2026-12-27T17:27:54.805Z",
       "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
       "tags": [
         "商业"
@@ -198,7 +256,7 @@
         "type": "Research media"
       },
       "region": "US",
-      "publishedAt": "2026-12-26T18:10:20.591Z",
+      "publishedAt": "2026-12-27T16:12:54.805Z",
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "tags": [
         "大模型",
@@ -218,7 +276,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-26T16:55:20.591Z",
+      "publishedAt": "2026-12-27T14:57:54.805Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
       "tags": [
         "安全",
@@ -238,72 +296,12 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-26T15:40:20.591Z",
+      "publishedAt": "2026-12-27T13:42:54.805Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
       "tags": [
         "大模型",
         "OpenAI",
         "Agent"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier...",
-      "analysis": "这条新闻属于技术路线信号，后续重点是可复现性、工程成本和是否能被开源或商业系统快速吸收。",
-      "category": "research",
-      "categoryLabel": "技术",
-      "impact": "medium",
-      "source": {
-        "name": "TechCrunch AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-26T14:25:20.591Z",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "tags": [
-        "技术",
-        "Anthropic",
-        "Agent"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-t",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "analysis": "政府、国安和监管相关内容会影响模型公司的销售边界、合规成本和跨境可用性。",
-      "category": "safety",
-      "categoryLabel": "安全",
-      "impact": "high",
-      "source": {
-        "name": "TechCrunch AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-26T13:10:20.591Z",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "tags": [
-        "安全"
-      ]
-    },
-    {
-      "id": "the-verge-ai-claude-is-refusing-to-do-a-ton-of-math-now",
-      "title": "Claude is refusing to do a ton of math now",
-      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them.",
-      "analysis": "模型新闻需要结合价格、延迟、上下文、工具调用和真实任务稳定性评估，单一榜单不足以判断产品竞争力。",
-      "category": "models",
-      "categoryLabel": "大模型",
-      "impact": "high",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-26T11:55:20.591Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "tags": [
-        "大模型",
-        "Anthropic"
       ]
     }
   ],
@@ -366,7 +364,7 @@
     }
   ],
   "watchlist": [
-    "OpenAI、Anthropic、NVIDIA 是否发布新的 API、价格或企业访问策略",
+    "OpenAI、Anthropic、Google、NVIDIA 是否发布新的 API、价格或企业访问策略",
     "X 高热讨论是否被主流媒体确认，还是停留在圈层争议",
     "AI 数据中心和芯片供应是否出现新的融资、电力或交付约束",
     "监管机构是否把 AI 安全、版权、金融建议或出口限制推进到执法层面"
