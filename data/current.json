@@ -1,14 +1,14 @@
 {
-  "editionDate": "2026-12-28",
-  "generatedAt": "2026-12-28T03:27:54.805Z",
-  "windowStart": "2026-12-27T03:27:54.805Z",
-  "windowEnd": "2026-12-28T03:27:54.805Z",
+  "editionDate": "2026-12-29",
+  "generatedAt": "2026-12-29T05:00:01.611Z",
+  "windowStart": "2026-12-28T05:00:01.611Z",
+  "windowEnd": "2026-12-29T05:00:01.611Z",
   "summary": "过去 24 小时 AI 新闻按技术、模型、商业、投资、安全与监管聚合。页面优先展示影响力高、来源清晰、并且能解释后续产业意义的信号。",
   "metrics": {
     "stories": 14,
     "sources": 8,
     "xSignals": 6,
-    "investmentMentions": 6
+    "investmentMentions": 7
   },
   "keylines": [
     {
@@ -26,6 +26,125 @@
   ],
   "stories": [
     {
+      "id": "techcrunch-ai-when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "analysis": "用自家 Agent 完成融资是强营销信号，但真正的验证在于企业客户是否愿意把高价值流程交给同类自动化系统。",
+      "category": "investment",
+      "categoryLabel": "投资",
+      "impact": "high",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-28T20:33:01.000Z",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "tags": [
+        "投资",
+        "OpenAI",
+        "Anthropic"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-ai-s-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "analysis": "安全与真实性议题正在从原则讨论进入可执行工具，媒体、平台和企业需要更快识别合成内容与自动化攻击。",
+      "category": "safety",
+      "categoryLabel": "安全",
+      "impact": "high",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-28T22:30:28.000Z",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "tags": [
+        "安全"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-can-a-word-guessing-game-keep-ai-under-control",
+      "title": "Can a word-guessing game keep AI under control?",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "analysis": "模型新闻需要结合价格、延迟、上下文、工具调用和真实任务稳定性评估，单一榜单不足以判断产品竞争力。",
+      "category": "models",
+      "categoryLabel": "大模型",
+      "impact": "high",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-28T21:27:00.000Z",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "tags": [
+        "大模型"
+      ]
+    },
+    {
+      "id": "google-ai-6-ways-to-stick-to-your-2027-resolutions-with-search",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "analysis": "这条新闻属于技术路线信号，后续重点是可复现性、工程成本和是否能被开源或商业系统快速吸收。",
+      "category": "research",
+      "categoryLabel": "技术",
+      "impact": "medium",
+      "source": {
+        "name": "Google AI Blog",
+        "type": "Official"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "tags": [
+        "技术",
+        "Google",
+        "多模态"
+      ]
+    },
+    {
+      "id": "the-verge-ai-trump-refuses-to-sign-tougher-ai-export-control-bill-but-will-let-i",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC.",
+      "analysis": "芯片、模型套件和 Agent 编排框架一起出现时，重点不是单点性能，而是端到端推理成本、部署效率和生态绑定。",
+      "category": "chips",
+      "categoryLabel": "芯片",
+      "impact": "medium",
+      "source": {
+        "name": "The Verge AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-28T15:13:10.000Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "tags": [
+        "芯片",
+        "监管"
+      ]
+    },
+    {
+      "id": "the-verge-ai-i-m-ready-to-hand-my-inbox-over-to-ai",
+      "title": "I’m ready to hand my inbox over to AI",
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up.",
+      "analysis": "这类观点把 AGI 路线之争重新拉回训练数据和世界模型问题：只扩大文本模型，未必能补足物理世界经验。",
+      "category": "business",
+      "categoryLabel": "商业",
+      "impact": "low",
+      "source": {
+        "name": "The Verge AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-28T16:33:04.000Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "tags": [
+        "商业"
+      ]
+    },
+    {
       "id": "techcrunch-ai-trump-warns-republicans-that-chip-export-bill-would-make-attack-on",
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
@@ -38,7 +157,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-27T22:15:00.000Z",
+      "publishedAt": "2026-12-29T03:45:01.611Z",
       "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
       "tags": [
         "芯片"
@@ -57,7 +176,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-27T19:32:22.000Z",
+      "publishedAt": "2026-12-29T02:30:01.611Z",
       "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
       "tags": [
         "安全",
@@ -77,7 +196,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "publishedAt": "2026-12-29T01:15:01.611Z",
       "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
       "tags": [
         "安全"
@@ -96,7 +215,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-28T02:12:54.805Z",
+      "publishedAt": "2026-12-29T00:00:01.611Z",
       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "tags": [
         "商业"
@@ -115,7 +234,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-28T00:57:54.805Z",
+      "publishedAt": "2026-12-28T22:45:01.611Z",
       "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
       "tags": [
         "大模型"
@@ -134,7 +253,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-27T23:42:54.805Z",
+      "publishedAt": "2026-12-28T21:30:01.611Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
       "tags": [
         "芯片",
@@ -154,7 +273,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-27T22:27:54.805Z",
+      "publishedAt": "2026-12-28T20:15:01.611Z",
       "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
       "tags": [
         "安全",
@@ -174,134 +293,13 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-27T21:12:54.805Z",
+      "publishedAt": "2026-12-28T19:00:01.611Z",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "tags": [
         "商业",
         "OpenAI",
         "Agent",
         "多模态"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-popular-to-do-app-things-now-works-with-chatgpt-and-claude",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "analysis": "模型新闻需要结合价格、延迟、上下文、工具调用和真实任务稳定性评估，单一榜单不足以判断产品竞争力。",
-      "category": "models",
-      "categoryLabel": "大模型",
-      "impact": "high",
-      "source": {
-        "name": "TechCrunch AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-27T19:57:54.805Z",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "tags": [
-        "大模型",
-        "OpenAI",
-        "Anthropic"
-      ]
-    },
-    {
-      "id": "the-verge-ai-rabbit-r1-gets-a-rebirth-with-os3-software-overhaul",
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware.",
-      "analysis": "这条新闻属于商业化信号，后续重点是它是否进入高频工作流，并形成稳定付费或留存。",
-      "category": "business",
-      "categoryLabel": "商业",
-      "impact": "medium",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-27T18:42:54.805Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "tags": [
-        "商业",
-        "Agent"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-why-tech-made-us-feel-insane-this-year",
-      "title": "Why tech made us feel insane this year",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "analysis": "这条新闻属于商业化信号，后续重点是它是否进入高频工作流，并形成稳定付费或留存。",
-      "category": "business",
-      "categoryLabel": "商业",
-      "impact": "low",
-      "source": {
-        "name": "TechCrunch AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-27T17:27:54.805Z",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "tags": [
-        "商业"
-      ]
-    },
-    {
-      "id": "mit-tr-ai-ai-is-giving-people-an-extreme-case-of-future-shock",
-      "title": "AI is giving people an extreme case of future shock",
-      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son.",
-      "analysis": "模型新闻需要结合价格、延迟、上下文、工具调用和真实任务稳定性评估，单一榜单不足以判断产品竞争力。",
-      "category": "models",
-      "categoryLabel": "大模型",
-      "impact": "high",
-      "source": {
-        "name": "MIT Technology Review",
-        "type": "Research media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-27T16:12:54.805Z",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "tags": [
-        "大模型",
-        "Anthropic"
-      ]
-    },
-    {
-      "id": "the-verge-ai-meta-employees-knew-ai-answers-might-drive-traffic-away-from-publis",
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on.",
-      "analysis": "版权诉讼的焦点正在从训练原则转向证据、数据集和输出归因，这会直接影响模型公司的合规成本与数据策略。",
-      "category": "safety",
-      "categoryLabel": "安全",
-      "impact": "high",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-27T14:57:54.805Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "tags": [
-        "安全",
-        "监管"
-      ]
-    },
-    {
-      "id": "the-verge-ai-openai-resumes-testing-model-that-wrote-poetry-and-held-a-wedding",
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had be...",
-      "analysis": "语音交互的重点从“能说话”转向打断、停顿、轮次管理和实时性，这会直接影响助手在日常场景里的可用性。",
-      "category": "models",
-      "categoryLabel": "大模型",
-      "impact": "high",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-27T13:42:54.805Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "tags": [
-        "大模型",
-        "OpenAI",
-        "Agent"
       ]
     }
   ],
