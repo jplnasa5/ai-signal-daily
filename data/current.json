@@ -1,14 +1,14 @@
 {
-  "editionDate": "2026-12-30",
-  "generatedAt": "2026-12-30T03:48:36.611Z",
-  "windowStart": "2026-12-29T03:48:36.611Z",
-  "windowEnd": "2026-12-30T03:48:36.611Z",
+  "editionDate": "2026-12-31",
+  "generatedAt": "2026-12-31T03:55:38.998Z",
+  "windowStart": "2026-12-30T03:55:38.998Z",
+  "windowEnd": "2026-12-31T03:55:38.998Z",
   "summary": "过去 24 小时 AI 新闻按技术、模型、商业、投资、安全与监管聚合。页面优先展示影响力高、来源清晰、并且能解释后续产业意义的信号。",
   "metrics": {
     "stories": 14,
     "sources": 8,
     "xSignals": 6,
-    "investmentMentions": 8
+    "investmentMentions": 7
   },
   "keylines": [
     {
@@ -26,6 +26,106 @@
   ],
   "stories": [
     {
+      "id": "techcrunch-ai-how-to-get-the-ai-pop-ups-in-your-google-docs-to-go-away",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "analysis": "模型新闻需要结合价格、延迟、上下文、工具调用和真实任务稳定性评估，单一榜单不足以判断产品竞争力。",
+      "category": "models",
+      "categoryLabel": "大模型",
+      "impact": "high",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-30T15:27:00.000Z",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "tags": [
+        "大模型",
+        "Google"
+      ]
+    },
+    {
+      "id": "the-verge-ai-google-s-gemini-ai-code-breach-is-being-investigated-by-the-fbi",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
+      "analysis": "AI 编程工具竞争正在进入大型迁移和多步骤修复场景，差异会体现在代码库理解、权限控制和可审计输出。",
+      "category": "safety",
+      "categoryLabel": "安全",
+      "impact": "high",
+      "source": {
+        "name": "The Verge AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-30T14:28:47.000Z",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "tags": [
+        "安全",
+        "Google"
+      ]
+    },
+    {
+      "id": "the-verge-ai-claude-s-office-suite-is-a-logical-step-toward-workplace-slopificat",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot?",
+      "analysis": "这条新闻更像模型供应链信号：OpenAI 与 Microsoft 的产品绑定会影响企业办公入口、模型议价权和未来替换成本。",
+      "category": "models",
+      "categoryLabel": "大模型",
+      "impact": "high",
+      "source": {
+        "name": "The Verge AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-30T16:07:27.000Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "tags": [
+        "大模型",
+        "Anthropic",
+        "Google"
+      ]
+    },
+    {
+      "id": "the-verge-ai-google-pulls-yet-another-pixel-ai-feature-that-it-hyped-at-launch",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos.",
+      "analysis": "这条新闻属于商业化信号，后续重点是它是否进入高频工作流，并形成稳定付费或留存。",
+      "category": "business",
+      "categoryLabel": "商业",
+      "impact": "low",
+      "source": {
+        "name": "The Verge AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-30T11:00:48.000Z",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "tags": [
+        "商业",
+        "Google"
+      ]
+    },
+    {
+      "id": "mit-tr-ai-job-titles-of-the-future-neural-implant-trainer",
+      "title": "Job titles of the future: Neural implant trainer",
+      "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS).",
+      "analysis": "这条新闻属于技术路线信号，后续重点是可复现性、工程成本和是否能被开源或商业系统快速吸收。",
+      "category": "research",
+      "categoryLabel": "技术",
+      "impact": "low",
+      "source": {
+        "name": "MIT Technology Review",
+        "type": "Research media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "tags": [
+        "技术"
+      ]
+    },
+    {
       "id": "techcrunch-ai-meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-ch",
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
@@ -38,7 +138,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-30T00:02:26.000Z",
+      "publishedAt": "2026-12-31T02:40:38.998Z",
       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
       "tags": [
         "商业"
@@ -57,7 +157,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-29T23:23:56.000Z",
+      "publishedAt": "2026-12-31T01:25:38.998Z",
       "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
       "tags": [
         "投资"
@@ -76,7 +176,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-29T23:02:50.000Z",
+      "publishedAt": "2026-12-31T00:10:38.998Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
       "tags": [
         "技术"
@@ -95,7 +195,7 @@
         "type": "Official"
       },
       "region": "US",
-      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "publishedAt": "2026-12-30T22:55:38.998Z",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
       "tags": [
         "大模型",
@@ -116,7 +216,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-29T20:15:00.000Z",
+      "publishedAt": "2026-12-30T21:40:38.998Z",
       "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
       "tags": [
         "商业",
@@ -136,7 +236,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-29T16:05:00.000Z",
+      "publishedAt": "2026-12-30T20:25:38.998Z",
       "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
       "tags": [
         "芯片",
@@ -156,7 +256,7 @@
         "type": "Official"
       },
       "region": "US",
-      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "publishedAt": "2026-12-30T19:10:38.998Z",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
       "tags": [
         "技术",
@@ -177,7 +277,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-29T15:45:00.000Z",
+      "publishedAt": "2026-12-30T17:55:38.998Z",
       "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
       "tags": [
         "商业",
@@ -197,111 +297,12 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-29T14:17:59.000Z",
+      "publishedAt": "2026-12-30T16:40:38.998Z",
       "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
       "tags": [
         "投资",
         "数据中心",
         "监管"
-      ]
-    },
-    {
-      "id": "the-verge-ai-playstation-has-been-training-ai-on-your-personal-data-for-months",
-      "title": "PlayStation has been training AI on your personal data for months",
-      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week.",
-      "analysis": "政府、国安和监管相关内容会影响模型公司的销售边界、合规成本和跨境可用性。",
-      "category": "policy",
-      "categoryLabel": "监管",
-      "impact": "medium",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-29T14:14:03.000Z",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "tags": [
-        "监管"
-      ]
-    },
-    {
-      "id": "the-verge-ai-anthropic-removes-claude-feature-that-silently-scanned-your-devices",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.",
-      "analysis": "AI 编程工具竞争正在进入大型迁移和多步骤修复场景，差异会体现在代码库理解、权限控制和可审计输出。",
-      "category": "models",
-      "categoryLabel": "大模型",
-      "impact": "high",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-29T11:11:29.000Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "tags": [
-        "大模型",
-        "Anthropic"
-      ]
-    },
-    {
-      "id": "mit-tr-ai-how-will-we-know-when-we-ve-found-life-beyond-earth",
-      "title": "How will we know when we’ve found life beyond Earth?",
-      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here.",
-      "analysis": "这条新闻属于商业化信号，后续重点是它是否进入高频工作流，并形成稳定付费或留存。",
-      "category": "business",
-      "categoryLabel": "商业",
-      "impact": "low",
-      "source": {
-        "name": "MIT Technology Review",
-        "type": "Research media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-29T10:00:00.000Z",
-      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
-      "tags": [
-        "商业"
-      ]
-    },
-    {
-      "id": "mit-tr-ai-four-predictions-for-cybersecurity-in-2027",
-      "title": "Four predictions for cybersecurity in 2027",
-      "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune.",
-      "analysis": "新模型发布不只看参数或跑分，还要看它在安全、工具调用和企业工作流里的稳定增益是否足以推动迁移。",
-      "category": "safety",
-      "categoryLabel": "安全",
-      "impact": "high",
-      "source": {
-        "name": "MIT Technology Review",
-        "type": "Research media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-29T10:00:00.000Z",
-      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
-      "tags": [
-        "安全",
-        "监管"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-      "analysis": "用自家 Agent 完成融资是强营销信号，但真正的验证在于企业客户是否愿意把高价值流程交给同类自动化系统。",
-      "category": "investment",
-      "categoryLabel": "投资",
-      "impact": "high",
-      "source": {
-        "name": "TechCrunch AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-30T02:33:36.611Z",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "tags": [
-        "投资",
-        "OpenAI",
-        "Anthropic"
       ]
     }
   ],
@@ -364,7 +365,7 @@
     }
   ],
   "watchlist": [
-    "OpenAI、Anthropic、Google、NVIDIA 是否发布新的 API、价格或企业访问策略",
+    "Anthropic、Google、NVIDIA 是否发布新的 API、价格或企业访问策略",
     "X 高热讨论是否被主流媒体确认，还是停留在圈层争议",
     "AI 数据中心和芯片供应是否出现新的融资、电力或交付约束",
     "监管机构是否把 AI 安全、版权、金融建议或出口限制推进到执法层面"
