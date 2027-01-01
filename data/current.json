@@ -1,14 +1,14 @@
 {
-  "editionDate": "2026-12-31",
-  "generatedAt": "2026-12-31T03:55:38.998Z",
-  "windowStart": "2026-12-30T03:55:38.998Z",
-  "windowEnd": "2026-12-31T03:55:38.998Z",
+  "editionDate": "2027-01-01",
+  "generatedAt": "2027-01-01T04:08:03.832Z",
+  "windowStart": "2026-12-31T04:08:03.832Z",
+  "windowEnd": "2027-01-01T04:08:03.832Z",
   "summary": "过去 24 小时 AI 新闻按技术、模型、商业、投资、安全与监管聚合。页面优先展示影响力高、来源清晰、并且能解释后续产业意义的信号。",
   "metrics": {
     "stories": 14,
     "sources": 8,
     "xSignals": 6,
-    "investmentMentions": 7
+    "investmentMentions": 8
   },
   "keylines": [
     {
@@ -26,6 +26,65 @@
   ],
   "stories": [
     {
+      "id": "the-verge-ai-2026-s-biggest-power-play",
+      "title": "2026’s biggest power play",
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses.",
+      "analysis": "AI 基础设施正在把云厂商的增长与能源压力绑在一起，后续要看算力扩张能否被电力、碳核算和效率提升消化。",
+      "category": "investment",
+      "categoryLabel": "投资",
+      "impact": "high",
+      "source": {
+        "name": "The Verge AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-31T22:50:12.000Z",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "tags": [
+        "投资",
+        "数据中心"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-the-ai-graveyard-a-running-list-of-projects-and-startups-that-didn",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "analysis": "用自家 Agent 完成融资是强营销信号，但真正的验证在于企业客户是否愿意把高价值流程交给同类自动化系统。",
+      "category": "business",
+      "categoryLabel": "商业",
+      "impact": "medium",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-31T18:30:00.000Z",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "tags": [
+        "商业",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-ai-is-coming-up-with-math-that-even-experts-find-strange",
+      "title": "AI is coming up with math that even experts find strange",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "analysis": "这条新闻属于商业化信号，后续重点是它是否进入高频工作流，并形成稳定付费或留存。",
+      "category": "business",
+      "categoryLabel": "商业",
+      "impact": "medium",
+      "source": {
+        "name": "TechCrunch AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-31T19:27:58.000Z",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "tags": [
+        "商业"
+      ]
+    },
+    {
       "id": "techcrunch-ai-how-to-get-the-ai-pop-ups-in-your-google-docs-to-go-away",
       "title": "How to get the AI pop-ups in your Google Docs to go away",
       "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
@@ -38,7 +97,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-30T15:27:00.000Z",
+      "publishedAt": "2027-01-01T02:53:03.832Z",
       "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
       "tags": [
         "大模型",
@@ -58,7 +117,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-30T14:28:47.000Z",
+      "publishedAt": "2027-01-01T01:38:03.832Z",
       "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
       "tags": [
         "安全",
@@ -78,7 +137,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-30T16:07:27.000Z",
+      "publishedAt": "2027-01-01T00:23:03.832Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
       "tags": [
         "大模型",
@@ -99,7 +158,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-30T11:00:48.000Z",
+      "publishedAt": "2026-12-31T23:08:03.832Z",
       "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
       "tags": [
         "商业",
@@ -119,7 +178,7 @@
         "type": "Research media"
       },
       "region": "US",
-      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "publishedAt": "2026-12-31T21:53:03.832Z",
       "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
       "tags": [
         "技术"
@@ -138,7 +197,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-31T02:40:38.998Z",
+      "publishedAt": "2026-12-31T20:38:03.832Z",
       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
       "tags": [
         "商业"
@@ -157,7 +216,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-31T01:25:38.998Z",
+      "publishedAt": "2026-12-31T19:23:03.832Z",
       "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
       "tags": [
         "投资"
@@ -176,7 +235,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-31T00:10:38.998Z",
+      "publishedAt": "2026-12-31T18:08:03.832Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
       "tags": [
         "技术"
@@ -195,7 +254,7 @@
         "type": "Official"
       },
       "region": "US",
-      "publishedAt": "2026-12-30T22:55:38.998Z",
+      "publishedAt": "2026-12-31T16:53:03.832Z",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
       "tags": [
         "大模型",
@@ -216,7 +275,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-30T21:40:38.998Z",
+      "publishedAt": "2026-12-31T15:38:03.832Z",
       "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
       "tags": [
         "商业",
@@ -236,73 +295,11 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-30T20:25:38.998Z",
+      "publishedAt": "2026-12-31T14:23:03.832Z",
       "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
       "tags": [
         "芯片",
         "NVIDIA"
-      ]
-    },
-    {
-      "id": "google-ai-the-latest-ai-news-we-announced-in-december-2026",
-      "title": "The latest AI news we announced in December 2026",
-      "summary": "Here are Google’s latest AI updates from December 2026",
-      "analysis": "这条新闻属于技术路线信号，后续重点是可复现性、工程成本和是否能被开源或商业系统快速吸收。",
-      "category": "research",
-      "categoryLabel": "技术",
-      "impact": "medium",
-      "source": {
-        "name": "Google AI Blog",
-        "type": "Official"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-30T19:10:38.998Z",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-      "tags": [
-        "技术",
-        "Google",
-        "多模态"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
-      "analysis": "资本与基础设施信号要和现金流、电力、算力利用率一起看，热度本身不等于可持续商业回报。",
-      "category": "business",
-      "categoryLabel": "商业",
-      "impact": "low",
-      "source": {
-        "name": "TechCrunch AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-30T17:55:38.998Z",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "tags": [
-        "商业",
-        "数据中心"
-      ]
-    },
-    {
-      "id": "the-verge-ai-a-guide-to-congress-big-plans-for-big-tech",
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action.",
-      "analysis": "这类观点把 AGI 路线之争重新拉回训练数据和世界模型问题：只扩大文本模型，未必能补足物理世界经验。",
-      "category": "investment",
-      "categoryLabel": "投资",
-      "impact": "high",
-      "source": {
-        "name": "The Verge AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-30T16:40:38.998Z",
-      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "tags": [
-        "投资",
-        "数据中心",
-        "监管"
       ]
     }
   ],
@@ -365,7 +362,7 @@
     }
   ],
   "watchlist": [
-    "Anthropic、Google、NVIDIA 是否发布新的 API、价格或企业访问策略",
+    "OpenAI、Anthropic、Google、NVIDIA 是否发布新的 API、价格或企业访问策略",
     "X 高热讨论是否被主流媒体确认，还是停留在圈层争议",
     "AI 数据中心和芯片供应是否出现新的融资、电力或交付约束",
     "监管机构是否把 AI 安全、版权、金融建议或出口限制推进到执法层面"
