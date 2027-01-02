@@ -1,14 +1,14 @@
 {
-  "editionDate": "2027-01-01",
-  "generatedAt": "2027-01-01T04:08:03.832Z",
-  "windowStart": "2026-12-31T04:08:03.832Z",
-  "windowEnd": "2027-01-01T04:08:03.832Z",
+  "editionDate": "2027-01-02",
+  "generatedAt": "2027-01-02T03:44:36.922Z",
+  "windowStart": "2027-01-01T03:44:36.922Z",
+  "windowEnd": "2027-01-02T03:44:36.922Z",
   "summary": "过去 24 小时 AI 新闻按技术、模型、商业、投资、安全与监管聚合。页面优先展示影响力高、来源清晰、并且能解释后续产业意义的信号。",
   "metrics": {
     "stories": 14,
     "sources": 8,
     "xSignals": 6,
-    "investmentMentions": 8
+    "investmentMentions": 7
   },
   "keylines": [
     {
@@ -26,6 +26,46 @@
   ],
   "stories": [
     {
+      "id": "the-verge-ai-plaud-says-a-hacker-may-have-accessed-your-private-recordings-and-c",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said.",
+      "analysis": "语音模型的体验差距会体现在延迟、自然停顿、噪声环境和多轮上下文保持，而不是单句生成质量。",
+      "category": "business",
+      "categoryLabel": "商业",
+      "impact": "medium",
+      "source": {
+        "name": "The Verge AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2027-01-01T21:55:18.000Z",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "tags": [
+        "商业"
+      ]
+    },
+    {
+      "id": "the-verge-ai-anthropic-says-it-unintentionally-sent-chat-and-location-data-to-a-",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years.",
+      "analysis": "模型新闻需要结合价格、延迟、上下文、工具调用和真实任务稳定性评估，单一榜单不足以判断产品竞争力。",
+      "category": "models",
+      "categoryLabel": "大模型",
+      "impact": "high",
+      "source": {
+        "name": "The Verge AI",
+        "type": "Tech media"
+      },
+      "region": "US",
+      "publishedAt": "2027-01-01T16:56:47.000Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "tags": [
+        "大模型",
+        "Anthropic",
+        "企业 AI"
+      ]
+    },
+    {
       "id": "the-verge-ai-2026-s-biggest-power-play",
       "title": "2026’s biggest power play",
       "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses.",
@@ -38,7 +78,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-31T22:50:12.000Z",
+      "publishedAt": "2027-01-02T02:29:36.922Z",
       "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
       "tags": [
         "投资",
@@ -58,7 +98,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-31T18:30:00.000Z",
+      "publishedAt": "2027-01-02T01:14:36.922Z",
       "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
       "tags": [
         "商业",
@@ -78,7 +118,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-31T19:27:58.000Z",
+      "publishedAt": "2027-01-01T23:59:36.922Z",
       "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
       "tags": [
         "商业"
@@ -97,7 +137,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2027-01-01T02:53:03.832Z",
+      "publishedAt": "2027-01-01T22:44:36.922Z",
       "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
       "tags": [
         "大模型",
@@ -117,7 +157,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2027-01-01T01:38:03.832Z",
+      "publishedAt": "2027-01-01T21:29:36.922Z",
       "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
       "tags": [
         "安全",
@@ -137,7 +177,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2027-01-01T00:23:03.832Z",
+      "publishedAt": "2027-01-01T20:14:36.922Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
       "tags": [
         "大模型",
@@ -158,7 +198,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-31T23:08:03.832Z",
+      "publishedAt": "2027-01-01T18:59:36.922Z",
       "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
       "tags": [
         "商业",
@@ -178,7 +218,7 @@
         "type": "Research media"
       },
       "region": "US",
-      "publishedAt": "2026-12-31T21:53:03.832Z",
+      "publishedAt": "2027-01-01T17:44:36.922Z",
       "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
       "tags": [
         "技术"
@@ -197,7 +237,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-31T20:38:03.832Z",
+      "publishedAt": "2027-01-01T16:29:36.922Z",
       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
       "tags": [
         "商业"
@@ -216,7 +256,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-31T19:23:03.832Z",
+      "publishedAt": "2027-01-01T15:14:36.922Z",
       "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
       "tags": [
         "投资"
@@ -235,7 +275,7 @@
         "type": "Tech media"
       },
       "region": "US",
-      "publishedAt": "2026-12-31T18:08:03.832Z",
+      "publishedAt": "2027-01-01T13:59:36.922Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
       "tags": [
         "技术"
@@ -254,52 +294,12 @@
         "type": "Official"
       },
       "region": "US",
-      "publishedAt": "2026-12-31T16:53:03.832Z",
+      "publishedAt": "2027-01-01T12:44:36.922Z",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
       "tags": [
         "大模型",
         "Google",
         "多模态"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-i",
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-      "analysis": "机器人方向的关键是用低成本数据补足真实世界采集瓶颈，游戏、仿真和交互轨迹可能成为物理 AI 的训练燃料。",
-      "category": "business",
-      "categoryLabel": "商业",
-      "impact": "medium",
-      "source": {
-        "name": "TechCrunch AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-31T15:38:03.832Z",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "tags": [
-        "商业",
-        "企业 AI"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-nvidia-s-biggest-startup-bets-since-2023-from-ai-labs-to-robots",
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-      "analysis": "用自家 Agent 完成融资是强营销信号，但真正的验证在于企业客户是否愿意把高价值流程交给同类自动化系统。",
-      "category": "chips",
-      "categoryLabel": "芯片",
-      "impact": "medium",
-      "source": {
-        "name": "TechCrunch AI",
-        "type": "Tech media"
-      },
-      "region": "US",
-      "publishedAt": "2026-12-31T14:23:03.832Z",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "tags": [
-        "芯片",
-        "NVIDIA"
       ]
     }
   ],
@@ -362,7 +362,7 @@
     }
   ],
   "watchlist": [
-    "OpenAI、Anthropic、Google、NVIDIA 是否发布新的 API、价格或企业访问策略",
+    "OpenAI、Anthropic、Google 是否发布新的 API、价格或企业访问策略",
     "X 高热讨论是否被主流媒体确认，还是停留在圈层争议",
     "AI 数据中心和芯片供应是否出现新的融资、电力或交付约束",
     "监管机构是否把 AI 安全、版权、金融建议或出口限制推进到执法层面"
